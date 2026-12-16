@@ -1,0 +1,162 @@
+# H-SCORE v2 configuration. Weights and level values live ONLY here.
+
+rubric:
+  path: data/rubric/H-SCORE_rubric_v2.md
+  version: "2.0"
+
+inputs:
+  reference_sheet: data/reference/reference_scoring_sheet_scored.xlsx
+  corpus: data/corpus/corpus_cves.txt
+  corpus_count: 943
+  tuning_count: 21
+  eval_count: 85
+
+# H-SCORE = 10 x sum_d (w_d x s_d)
+weights: {PAD: 0.20, ES: 0.20, HL: 0.20, AS: 0.20, MS: 0.20}
+
+levels:
+  PAD: {T: 1.0, E: 0.6, S: 0.2}
+  ES:  {T: 0.2, D: 0.4, W: 0.7, A: 1.0}
+  HL:  {V: 0.2, F: 0.6, H: 1.0}
+  AS:  {I: 0.3, P: 0.6, A: 0.9, C: 1.0}
+  MS:  {F: 0.1, P: 0.4, M: 0.7, U: 1.0}
+
+# Endpoints: the env variable NAMES that hold the URL and key (values stay in .env).
+endpoints:
+  gateway: {base_url_env: LLM_BASE_URL, api_key_env: LLM_API_KEY}
+  local:   {base_url_env: LOCAL_LLM_BASE_URL, api_key_env: null}
+
+models:
+  claude-haiku: {name: ai2s-external-claude-haiku-4-5, endpoint: gateway, cache_control: true}
+  gpt-luna:     {name: ai2s-external-gpt-5.6-luna,     endpoint: gateway, cache_control: false}  # the gateway reuses no prefix for this model
+  # Local open-weight models behind an OpenAI-compatible server (endpoint: local -> LOCAL_LLM_BASE_URL).
+  # Run one server at a time. `name` must be exactly what the server lists at /v1/models. Declare what the
+  # server cannot report: gpu, and for Ollama the context length it was started with (vLLM reports its own).
+  qwen2.5-32b:          {name: Qwen/Qwen2.5-32B-Instruct, endpoint: local, server: vllm, context_length: 32768, quantization: bf16, gpu: ""}
+  llama-3.3-70b:        {name: meta-llama/Llama-3.3-70B-Instruct, endpoint: local, server: vllm, context_length: 32768, quantization: bf16, gpu: ""}
+  qwen2.5-32b-ollama:   {name: "qwen2.5:32b-instruct", endpoint: local, server: ollama, context_length: 32768, quantization: Q4_K_M, gpu: ""}
+  llama-3.3-70b-ollama: {name: "llama3.3:70b", endpoint: local, server: ollama, context_length: 32768, quantization: Q4_K_M, gpu: ""}
+runs: [gpt-luna]                # Haiku stays configured but is not run for now
+primary_model: gpt-luna
+
+# Optional per-agent model override (agent name -> model key). Leave empty so that,
+# in a run for model X, model X fills every LLM role.
+agent_models: {}
+
+llm:
+  temperature: 0
+  max_tokens: 4000
+  json_mode: true
+  concurrency: 2
+  requests_per_minute: 30
+  max_tries: 5          # for 429 / 5xx / connection errors
+  backoff_base_s: 2.0
+  timeout_s: 180
+
+# Prompt assembly. The fixed prefix (system text + rubric + few-shot examples) is identical for every
+# CVE, so the gateway can cache it.
+prompt:
+  fewshot_list: core            # stored list in data/fewshot/examples_v2.json (6-8 per dimension; up to 13 for ES and MS)
+  # Examples every `core` list must contain. PAD: two depth-unknown cases (UART named with no location)
+  # and the designed-interface case (alloc8).
+  fewshot_required:
+    PAD: [CVE-2026-1410, CVE-2026-1411, CVE-2019-9536]
+  target_excerpt_chars: 12000
+  reader_excerpt_chars: 12000
+  cve_workers: 2
+
+# The shared GitHub copy (scripts/sync_shared.py). The clone path is relative to this repository.
+sharing:
+  repo: mellica97/hscore-v2
+  clone: ../hscore-v2-shared
+
+# Human review queue (spec section 8).
+review:
+  rule1_confirm: true            # also queue cases where MS rule 1 changed the MS letter
+
+# Critic (spec 6.6). rescore: a flagged dimension is re-scored once and remaining disputes go to the
+# arbitrator. advisory: valid findings go to the review queue and no letter changes.
+critic:
+  mode: rescore
+  per_model: {gpt-luna: advisory, claude-haiku: advisory}  # Luna: 2026-11-12 tuning run, final letters 90/105 vs scorer-only 91/105; Haiku: advisory to match the Luna corpus run
+  adopt_requires_confidence: true  # rescore mode: only a confident arbitrator decision may change a letter
+
+# PAD Extended / Invasive: the location quote must contain at least one of these terms (whole words; a
+# term also matches its plural / -ed / -ing form). Otherwise code adds a K2 finding instead of accepting it.
+# Words that are ambiguous in advisories (shell, cover, internal, inside, trace) are left out on purpose.
+pad_location_terms: [open, opened, opening, enclosure, case, casing, housing, lid, teardown, disassemble, disassembled,
+                     disassembly, dismantle, dismantled, PCB, PCBA, board, mainboard, motherboard, logic board,
+                     circuit board, pad, test pad, test point, header, pin header, solder, soldered, soldering,
+                     desolder, desoldered, desoldering, remove, removed, removing, removal, chip-off, decap,
+                     decapping, decapsulate, decapsulated, decapsulation, package, die, bonding wire, probe, probed,
+                     probing, microprobe, glitch, glitched, glitching, fault injection, EMFI, clip, in-circuit]
+
+# Validation hook: a reference cell that names one of these sources relies on that domain; if the domain is
+# not among the CVE's NVD references, the cell is flagged "reference relies on non-NVD source".
+validation:
+  named_sources:
+    Black Hat: blackhat.com
+    DEF CON: defcon.org
+    USENIX: usenix.org
+    WOOT: usenix.org
+    arXiv: arxiv.org
+    Ars Technica: arstechnica.com
+    NinjaLab: ninjalab.io
+    LimitedResults: limitedresults.com
+    TPM-Fail: tpm.fail
+
+# CNAs that are NOT the product vendor: a CVSS E: or RL: value they set is a pointer only.
+# Matched (case-insensitive substring) against the source of each CVSS vector.
+third_party_cnas: [vuldb, mitre, cert.org, certcc, cert/cc, jpcert, incibe, cert.pl, cert-pl, cert-in, twcert,
+                   icscert, ics-cert, cisa, github_m, security-advisories@github.com, patchstack, wpscan,
+                   wordfence, snyk, huntr, vulncheck, zdi, zerodayinitiative, nvd@nist.gov, tenable, rapid7,
+                   talos, sec-consult, syss]
+
+# US$ per million tokens, keyed by the gateway's model name. Local models cost 0.
+# Optional per model: cached_input (tokens read from the prompt cache) and cache_write; both default to `input`.
+prices_usd_per_million_tokens:
+  ai2s-external-claude-haiku-4-5: {input: 0.00, output: 0.00}
+  ai2s-external-gpt-5.6-luna:     {input: 0.00, output: 0.00}
+
+# Evidence snapshot the paper reports. It is sealed (read-only for every code path); new evidence always
+# goes into a new snapshot ID (scripts/refresh.py, or run_researcher.py --refresh-evidence --snapshot <new ID>).
+snapshot:
+  pinned: S20261111
+  sha256: "4dbb8233c7023770d06b28f7c543672c279f8e1ecee369950eb62b122bfb7500"                     # digest of the pinned snapshot; set by `scripts/pin_inputs.py --snapshot` after the
+                                 # evidence run, then shared with the snapshot archive. Offline runs require it.
+
+# Dynamic refresh (scripts/refresh.py, spec section 9). It re-scores only ES and MS, only for these models
+# (empty: the primary model), into a new snapshot; the paper keeps reporting snapshot.pinned.
+refresh:
+  models: [gpt-luna]
+  github_every_days: 7          # the GitHub proof-of-concept re-check runs at most this often (--github yes forces it)
+  nvd_max_window_days: 120      # NVD's limit for one lastModStartDate/lastModEndDate query
+  max_cost_usd: 2.0             # stop before (and during) a refresh whose model calls would cost more (list prices)
+
+# The inputs every run must use. A run refuses to start if the rubric or few-shot file differs from these (and,
+# offline, the snapshot from snapshot.sha256), unless --allow-different-inputs is given. Set with pin_inputs.py.
+pinned_inputs:
+  rubric_sha256: "55538c3832fe38c5f5f51a5d5168d4d87601e610c80ac95871799c5b2f934471"
+  fewshot_sha256: "2ef1cee78310979137f52e7047ccfe3a13b277a89288b21ca2cc102f1b0fdc49"
+
+researcher:
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+  archive_user_agent: "hscore-research/2.0 (academic vulnerability-evidence study)"
+  timeout_s: 30
+  max_bytes: 20000000
+  max_text_chars: 400000
+  fetch_workers: 6
+  per_host_delay_s: 1.0
+  use_web_archive: true          # read an archived copy when the live page is dead or blocked (flagged via_archive)
+  github_repos_per_cve: 5        # kept per CVE, ranked by stars. A repository the NVD record links to is always kept.
+                                 # Otherwise: exact CVE ID in the name, description or README; not a fork; not an
+                                 # aggregator; and the two limits below
+  github_readme_max_cves: 3      # the README may name at most this many distinct CVE IDs
+  github_large_repo_files: 1000  # a repository with more files than this is a copy of a large upstream project: skipped
+  excerpt_chars_per_reference: 12000
+  render_empty: true             # an "empty" page is loaded once in headless Chromium (Playwright) before the archive
+  render_timeout_s: 30           # no login, no challenge solving: a challenge, login or paywall is recorded "blocked"
+
+mitre:
+  cwe:   {version: "4.20", url: "https://cwe.mitre.org/data/xml/cwec_v4.20.xml.zip", file: data/mitre/cwec_v4.20.xml.zip}
+  capec: {version: "3.9",  url: "https://capec.mitre.org/data/xml/capec_v3.9.xml",   file: data/mitre/capec_v3.9.xml}

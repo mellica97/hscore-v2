@@ -1,0 +1,18 @@
+[project]
+name = "hscore"
+version = "2.0.0"
+description = "H-SCORE v2 scoring system for hardware and firmware CVEs"
+requires-python = ">=3.12,<3.13"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "scripts"]
+testpaths = ["tests"]
+markers = ["live: calls the real LLM gateway (run with -m live)"]
+addopts = "-m 'not live'"

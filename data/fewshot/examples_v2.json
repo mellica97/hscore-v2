@@ -1,0 +1,1816 @@
+{
+ "core_ineligible": {
+  "AS": {},
+  "ES": {},
+  "HL": {},
+  "MS": {},
+  "PAD": {
+   "CVE-2019-19560": "PAD E with no location passage in its shortened input",
+   "CVE-2020-13468": "PAD S with no location passage in its shortened input",
+   "CVE-2025-47822": "PAD E with no location passage in its shortened input"
+  }
+ },
+ "core_required": {
+  "AS": [],
+  "ES": [],
+  "HL": [],
+  "MS": [],
+  "PAD": [
+   "CVE-2026-1410",
+   "CVE-2026-1411",
+   "CVE-2019-9536"
+  ]
+ },
+ "core_uncovered": {
+  "AS": [],
+  "ES": [],
+  "HL": [],
+  "MS": [],
+  "PAD": []
+ },
+ "coverage": {
+  "AS": [
+   "as_evidence:catalog part",
+   "as_evidence:multi-maker list",
+   "distinction:key distinction",
+   "letter:A",
+   "letter:I",
+   "letter:P",
+   "rule:2",
+   "rule:3",
+   "rule:4"
+  ],
+  "ES": [
+   "content:3a-released-tool",
+   "content:3b-numbered-procedure",
+   "content:6a-demonstration",
+   "content:6a-demonstration-side-channel-or-fi",
+   "content:descriptive-only",
+   "content:different-product",
+   "content:kev",
+   "content:other",
+   "content:vendor-statement",
+   "letter:A",
+   "letter:D",
+   "letter:T",
+   "letter:W"
+  ],
+  "HL": [
+   "distinction:key distinction",
+   "letter:F",
+   "letter:H",
+   "letter:V",
+   "root_unpatchable",
+   "rule:1",
+   "rule:2",
+   "rule:3"
+  ],
+  "MS": [
+   "distinction:coverage test",
+   "distinction:new-device rule",
+   "letter:F",
+   "letter:M",
+   "letter:P",
+   "letter:U",
+   "ms_tag:advice-only",
+   "ms_tag:declined",
+   "ms_tag:direct",
+   "ms_tag:end-of-life",
+   "ms_tag:fix-pending",
+   "ms_tag:no-response",
+   "ms_tag:not-vendor-delivered",
+   "ms_tag:partial-coverage",
+   "ms_tag:rollout-unverified",
+   "ms_tag:unknown",
+   "ms_tag:unversioned",
+   "ms_tag:upstream",
+   "ms_tag:vendor-mitigation",
+   "new_device_fix",
+   "root_unpatchable",
+   "rule:1",
+   "rule:3",
+   "rule:4"
+  ],
+  "PAD": [
+   "depth_unknown",
+   "distinction:key distinction",
+   "distinction:shallowest",
+   "letter:E",
+   "letter:S",
+   "letter:T",
+   "rule:0",
+   "rule:2",
+   "rule:3",
+   "rule:4"
+  ]
+ },
+ "examples": [
+  {
+   "cve": "CVE-2022-20660",
+   "evidence_sha256": "75940a4cc87933c4a06934fc51fad12c4be0e91dd1bb985bded1dffb14ed947b",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-20660\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): cisco:ip_conference_phone_7832_firmware, cisco:ip_conference_phone_8832_firmware, cisco:ip_phone_7811_firmware, cisco:ip_phone_7821_firmware, cisco:ip_phone_7841_firmware, cisco:ip_phone_7861_firmware, cisco:ip_phone_8811_firmware, cisco:ip_phone_8841_firmware (+12 more)\n[E1] NVD description\n(((\nA vulnerability in the information storage architecture of several Cisco IP Phone models could allow an unauthenticated, physical attacker to obtain confidential information from an affected device. This vulnerability is due to unencrypted storage of confidential information on an affected device. An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips. A successful exploit could allow the attacker to obtain confidential information from the device, which could be used for subsequent attacks.\n)))\n[E2] https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ip-phone-info-disc-fRdJfOxA\n(((\nIP Conference Phone 7832\n\nIP Conference Phone 8832\n\nIP Phones 7811, 7821, 7841, and 7861\n\nIP Phones 8811, 8841, 8845, 8851, 8861, and 8865\n\nUnified IP Conference Phone 8831\n\nUnified IP Conference Phone 8831 for Third-Party Call Control\n\nUnified IP Phones 7945G, 7965G, and 7975G\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-20660\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): cisco:ip_conference_phone_7832_firmware, cisco:ip_conference_phone_8832_firmware, cisco:ip_phone_7811_firmware, cisco:ip_phone_7821_firmware, cisco:ip_phone_7841_firmware, cisco:ip_phone_7861_firmware, cisco:ip_phone_8811_firmware, cisco:ip_phone_8841_firmware (+12 more)\n[E1] NVD description\n(((\nA vulnerability in the information storage architecture of several Cisco IP Phone models could allow an unauthenticated, physical attacker to obtain confidential information from an affected device. This vulnerability is due to unencrypted storage of confidential information on an affected device. An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips. A successful exploit could allow the attacker to obtain confidential information from the device, which could be used for subsequent attacks.\n)))\n[E2] http://packetstormsecurity.com/files/165567/Cisco-IP-Phone-Cleartext-Password-Storage.html\n(((\n----------------------------------------\n\nVulnerable / tested versions:\n-----------------------------\nThe following firmware/device has been tested:\n* Cisco IP Phone 7821: Firmware version 12.8.1-0001-455\n\nThe vendor confirmed that the following devices are affected:\n* Cisco IP Phone 78x1 all releases before firmware version 14.1.1\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-20660\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): cisco:ip_conference_phone_7832_firmware, cisco:ip_conference_phone_8832_firmware, cisco:ip_phone_7811_firmware, cisco:ip_phone_7821_firmware, cisco:ip_phone_7841_firmware, cisco:ip_phone_7861_firmware, cisco:ip_phone_8811_firmware, cisco:ip_phone_8841_firmware (+12 more)\n[E1] NVD description\n(((\nA vulnerability in the information storage architecture of several Cisco IP Phone models could allow an unauthenticated, physical attacker to obtain confidential information from an affected device. This vulnerability is due to unencrypted storage of confidential information on an affected device. An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips. A successful exploit could allow the attacker to obtain confidential information from the device, which could be used for subsequent attacks.\n)))\n[E2] https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ip-phone-info-disc-fRdJfOxA\n(((\nA vulnerability in the information storage architecture of several Cisco IP Phone models could allow an unauthenticated, physical attacker to obtain confidential information from an affected device.\n\nThis vulnerability is due to unencrypted storage of confidential information on an affected device. An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips. A successful exploit could allow the attacker to obtain confidential information from the device, which could be used for subsequent attacks.\n\nCisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability.\n\nThis advisory is available at the following link:\nhttps://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ip-phone-info-disc-fRdJfOxA\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-20660\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): cisco:ip_conference_phone_7832_firmware, cisco:ip_conference_phone_8832_firmware, cisco:ip_phone_7811_firmware, cisco:ip_phone_7821_firmware, cisco:ip_phone_7841_firmware, cisco:ip_phone_7861_firmware, cisco:ip_phone_8811_firmware, cisco:ip_phone_8841_firmware (+12 more)\n[E1] NVD description\n(((\nA vulnerability in the information storage architecture of several Cisco IP Phone models could allow an unauthenticated, physical attacker to obtain confidential information from an affected device. This vulnerability is due to unencrypted storage of confidential information on an affected device. An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips. A successful exploit could allow the attacker to obtain confidential information from the device, which could be used for subsequent attacks.\n)))\n[E2] https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ip-phone-info-disc-fRdJfOxA\n(((\nUnified IP Conference Phone 8831\nUnified IP Conference Phone 8831 for Third-Party Call Control\nCSCvy39054\nEnd of software maintenance. No fix available. See the next section.\n\nUnified IP Phones 7945G, 7965G, and 7975G\nCSCvy39059\nEnd of software maintenance. No fix available. See the next section.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-20660\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): cisco:ip_conference_phone_7832_firmware, cisco:ip_conference_phone_8832_firmware, cisco:ip_phone_7811_firmware, cisco:ip_phone_7821_firmware, cisco:ip_phone_7841_firmware, cisco:ip_phone_7861_firmware, cisco:ip_phone_8811_firmware, cisco:ip_phone_8841_firmware (+12 more)\n[E1] NVD description\n(((\nA vulnerability in the information storage architecture of several Cisco IP Phone models could allow an unauthenticated, physical attacker to obtain confidential information from an affected device. This vulnerability is due to unencrypted storage of confidential information on an affected device. An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips. A successful exploit could allow the attacker to obtain confidential information from the device, which could be used for subsequent attacks.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "P",
+     "passage_id": "E2",
+     "quote": "IP Phones 8811, 8841, 8845, 8851, 8861, and 8865",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "AS rule 3: the CVE names several models in one vendor's line -> Product.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Affected: IP Phones 7811, 7821, 7841, 7861, 8811, 8841, 8845, 8851, 8861, 8865, 7832, 8832, 8831",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "demonstration on the named product",
+     "letter": "D",
+     "passage_id": "E2",
+     "quote": "The following firmware/device has been tested:",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: demonstration on the named product | SEC Consult SA-20220113-0 gives a proof of concept and states \"The following firmware/device has been tested: Cisco IP Phone 7821\" | seclists.org/fulldisclosure/2022/Jan/34 (pasted 2026-11-10) -> Demonstrated (6a). Not Weaponized: the extraction step is described only generically.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD reference tagged Exploit: packetstormsecurity.com/files/165567 [Exploit]; not in KEV",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "This vulnerability is due to unencrypted storage of confidential information on an affected device.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL rule 2: unencrypted storage of confidential data by the phone firmware, a design choice in device code that a firmware update changes -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "This vulnerability is due to unencrypted storage of confidential information on an affected device ... Cisco has released software updates that address this vulnerability.",
+     "sheet_quote_status": "verbatim-in-segments"
+    },
+    "MS": {
+     "letter": "P",
+     "ms_tag": "partial-coverage",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "End of software maintenance. No fix available. See the next section.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: partial-coverage] MS rule 3 coverage test: Cisco fixed most named phones (14.1(1); 9.4(1)SR5 for the 3905; 11.0(6)SR2 for the 8821), but for the Unified IP Conference Phone 8831 (named in the CVE) and the 7945G/7965G/7975G the advisory states 'End of software maintenance. No fix available.' -> Partly fixed. Checked against the Cisco CSAF on 2026-11-09.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD CPE 'up to (excluding)'; SEC Consult: fixed version: Firmware 14.1.1, 11.0(6)SR2, 9.4(1)SR5",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "S",
+     "passage_id": "E1",
+     "quote": "An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "PAD rule 2: the CVE describes removing a flash chip from the board -> Invasive.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "An attacker could exploit this vulnerability by physically extracting and accessing one of the flash memory chips.",
+     "sheet_quote_status": "verbatim"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2025-15083",
+   "evidence_sha256": "fee374a1dc6e93d4d971261b31ff48a93e01c1988781b04e5b54166332bc6bca",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-15083\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): gztozed:zlt_m30s_firmware\n[E1] NVD description\n(((\nA vulnerability was determined in TOZED ZLT M30s up to 1.47. The affected element is an unknown function of the component UART Interface. Executing manipulation can lead to on-chip debug and test interface with improper access control. The physical device can be targeted for the attack. Attacks of this nature are highly complex. The exploitability is described as difficult. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-15083\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): gztozed:zlt_m30s_firmware\n[E1] NVD description\n(((\nA vulnerability was determined in TOZED ZLT M30s up to 1.47. The affected element is an unknown function of the component UART Interface. Executing manipulation can lead to on-chip debug and test interface with improper access control. The physical device can be targeted for the attack. Attacks of this nature are highly complex. The exploitability is described as difficult. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n[E2] https://hacklab.eu.org/blogs/zlt_m30s_debug_interface\n(((\nHackLab by gr33pp\n\nHackLab\n\nBlogs\n\nAbout\n\nTOZED ZLT M30s Information Disclosure via Debug Interface\n\nTOZED ZLT M30S v1.47 - Information Exposure via Debug Interface\n\n9th Nov 2025\n\nCVEHardware\n\nZLT M30S v1.47 - Information Exposure via Debug Interface\n\nCategory: CVE\n\nResearcher: Ramon Bello (gr33pp / S33K3R)\n\nCVE-2025-15083\n\nTL; DR\n\nInformation exposure vulnerability has been identified in TOZED ZLT M30S firmware verson v1.47. The device's internal Universal Asynchronous Reciever-Transmitter (UART) debugging console, logs the current and factory-set default Wi-Fi credentials in plain text during the boot and factory reset sequences, respectively.\n\nPOC\n\nAccess requirements: Requires Physical Access to the device, a USB-to-TTL serial adapter and some soldering skills :) (I have a bad soldering iron btw )\n\nSteps\n\nDecouple the the mobile router and separate the PCB from the casing.\n\nLocate the UART pads, it is beside the reset button.\n\nTX GND RX pads identified\n\nUsing your soldering skills, attach wires to the three pads. GND pad is quite flexible, I took mine from the negative battery terminal (Remember I have a bad soldering iron TT )\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-15083\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): gztozed:zlt_m30s_firmware\n[E1] NVD description\n(((\nA vulnerability was determined in TOZED ZLT M30s up to 1.47. The affected element is an unknown function of the component UART Interface. Executing manipulation can lead to on-chip debug and test interface with improper access control. The physical device can be targeted for the attack. Attacks of this nature are highly complex. The exploitability is described as difficult. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n[E2] https://hacklab.eu.org/blogs/zlt_m30s_debug_interface\n(((\nCVE-2025-15083\n\nTL; DR\n\nInformation exposure vulnerability has been identified in TOZED ZLT M30S firmware verson v1.47. The device's internal Universal Asynchronous Reciever-Transmitter (UART) debugging console, logs the current and factory-set default Wi-Fi credentials in plain text during the boot and factory reset sequences, respectively.\n\nPOC\n\nAccess requirements: Requires Physical Access to the device, a USB-to-TTL serial adapter and some soldering skills :) (I have a bad soldering iron btw )\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-15083\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): gztozed:zlt_m30s_firmware\n[E1] NVD description\n(((\nA vulnerability was determined in TOZED ZLT M30s up to 1.47. The affected element is an unknown function of the component UART Interface. Executing manipulation can lead to on-chip debug and test interface with improper access control. The physical device can be targeted for the attack. Attacks of this nature are highly complex. The exploitability is described as difficult. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-15083\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): gztozed:zlt_m30s_firmware\n[E1] NVD description\n(((\nA vulnerability was determined in TOZED ZLT M30s up to 1.47. The affected element is an unknown function of the component UART Interface. Executing manipulation can lead to on-chip debug and test interface with improper access control. The physical device can be targeted for the attack. Attacks of this nature are highly complex. The exploitability is described as difficult. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n[E2] https://hacklab.eu.org/blogs/zlt_m30s_debug_interface\n(((\nLocate the UART pads, it is beside the reset button.\n\nTX GND RX pads identified\n\nUsing your soldering skills, attach wires to the three pads. GND pad is quite flexible, I took mine from the negative battery terminal (Remember I have a bad soldering iron TT )\n\nConnect the wires to your USB-to-TTL serial adapter. Here, I used a raspberry pico lying around as my serial adapter.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "I",
+     "quote_basis": "omitted",
+     "reason": "AS rule 4: one model (TOZED ZLT M30s) -> Isolated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Products: gztozed:zlt_m30s_firmware (TOZED ZLT M30s only)",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "numbered reproduction procedure, logical/procedural physical attack",
+     "letter": "W",
+     "quote_basis": "omitted",
+     "reason": "ES: numbered reproduction procedure, logical/procedural physical attack | the researcher write-up for TOZED ZLT M30S v1.47 gives an ordered, device-specific procedure and reports the result (credentials shown in the console log) | hacklab.eu.org/blogs/zlt_m30s_debug_interface (pasted 2026-11-10) -> Weaponized (3b). Not side-channel or fault injection.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD reference tagged Exploit: hacklab.eu.org/blogs/zlt_m30s_debug_interface [Exploit] (VulDB E:P is third-party, ignored)",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E2",
+     "quote": "Information exposure vulnerability has been identified in TOZED ZLT M30S firmware verson v1.47. The device's internal Universal Asynchronous Reciever-Transmitter (UART) debugging console, logs the current and factory-set default Wi-Fi credentials in plain text during the boot and factory reset sequences, respectively.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL key distinction (debug interfaces): access to the UART console and what it prints are firmware/configuration choices, not a silicon property -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "The device's internal UART debugging console logs the current and factory-set default Wi-Fi credentials in plain text during the boot",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "no-response",
+     "new_device_fix": false,
+     "passage_id": "E1",
+     "quote": "The vendor was contacted early about this disclosure but did not respond in any way.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[MS tag: no-response] MS rule 4, researcher evidence: the CVE record documents a disclosure attempt (\"The vendor was contacted early about this disclosure but did not respond in any way\"); no fix or mitigation found -> Unremediated. Label status: unconfirmed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "unconfirmed",
+     "sheet_quote": "The vendor was contacted early about this disclosure but did not respond in any way.",
+     "sheet_quote_status": "verbatim"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "E",
+     "passage_id": "E2",
+     "quote": "attach wires to the three pads.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "PAD rule 2 + soldering distinction: the write-up places the UART on pads on the PCB inside the case; a soldered connection is not a board modification -> Extended.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Decouple the mobile router and separate the PCB from the casing. Locate the UART pads ... attach wires to the three pads.",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2020-13799",
+   "evidence_sha256": "f4fb2891dc8302f35db7df1369e1035c61b9356d9825fd2ccbfe2404a0c84d90",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13799\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): trustedfirmware:op-tee, westerndigital:inand_cl_em132_firmware, westerndigital:inand_ix_em132_firmware, westerndigital:inand_ix_em132_xi_firmware\n[E1] NVD description\n(((\nWestern Digital has identified a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe. The RPMB protocol is specified by industry standards bodies and is implemented by storage devices from multiple vendors to assist host systems in securing trusted firmware. Several scenarios have been identified in which the RPMB state may be affected by an attacker without the knowledge of the trusted component that uses the RPMB feature.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13799\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): trustedfirmware:op-tee, westerndigital:inand_cl_em132_firmware, westerndigital:inand_ix_em132_firmware, westerndigital:inand_ix_em132_xi_firmware\n[E1] NVD description\n(((\nWestern Digital has identified a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe. The RPMB protocol is specified by industry standards bodies and is implemented by storage devices from multiple vendors to assist host systems in securing trusted firmware. Several scenarios have been identified in which the RPMB state may be affected by an attacker without the knowledge of the trusted component that uses the RPMB feature.\n)))\n[E2] https://www.westerndigital.com/support/productsecurity/wdc-20008-replay-attack-vulnerabilities-rpmb-protocol-applications\n(((\nWDC-20008 Replay Attack Vulnerabilities in RPMB Protocol Applications | Western Digital\n\n⚲\n\nSupport\n\nPartners\n\nBlog\n\nCompany\n\nSHOP\n\nPRODUCTS\n\nSolutions\n\nIndustries\n\nAutomotive & Transportation\n\nBanking & Finance\n\nGovernment\n\nHealth Care & Research\n\nMedia & Entertainment\n\nOil & Gas\n\nTelecommunications\n\nUse Cases\n\nApplication Workload\n\nBig Data\n\nData Protection & Management\n\nHybrid Cloud\n\nIoT & Edge\n\nSurveillance\n\nVirtualization\n\nFor personal storage solutions visit these Western Digital brands\n\nAt G-Technology® we design some of the highest-performing and most reliable leading-edge storage solutions for end-to-end creative workflows.\n\nEvery day, millions of people count on the performance, quality, and reliability of SanDisk®-branded products.\n\nWD® is a leading global data storage brand that empowers people to create, manage, experience and preserve digital content on a range of devices.\n\nBUCKLE UP\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13799\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): trustedfirmware:op-tee, westerndigital:inand_cl_em132_firmware, westerndigital:inand_ix_em132_firmware, westerndigital:inand_ix_em132_xi_firmware\n[E1] NVD description\n(((\nWestern Digital has identified a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe. The RPMB protocol is specified by industry standards bodies and is implemented by storage devices from multiple vendors to assist host systems in securing trusted firmware. Several scenarios have been identified in which the RPMB state may be affected by an attacker without the knowledge of the trusted component that uses the RPMB feature.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13799\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): trustedfirmware:op-tee, westerndigital:inand_cl_em132_firmware, westerndigital:inand_ix_em132_firmware, westerndigital:inand_ix_em132_xi_firmware\n[E1] NVD description\n(((\nWestern Digital has identified a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe. The RPMB protocol is specified by industry standards bodies and is implemented by storage devices from multiple vendors to assist host systems in securing trusted firmware. Several scenarios have been identified in which the RPMB state may be affected by an attacker without the knowledge of the trusted component that uses the RPMB feature.\n)))\n[E2] https://www.westerndigital.com/support/productsecurity/wdc-20008-replay-attack-vulnerabilities-rpmb-protocol-applications\n(((\nThe impact of these vulnerabilities will depend on how hosts use the RPMB feature, and affected hosts may address these vulnerabilities by incorporating specific mitigations into their initialization and error-handling routines.\n)))\n[E3] https://www.westerndigital.com/support/productsecurity/wdc-20008-replay-attack-vulnerabilities-rpmb-protocol-applications\n(((\nUpdates should be provided by vendors of host systems which rely on the RPMB feature as part of their security architecture. Affected product vendors should reach out to the provider of their host processor or Trusted Execution Environment (TEE) software for details on remediation status. Where available, we have listed the status from specific vendors below.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13799\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): trustedfirmware:op-tee, westerndigital:inand_cl_em132_firmware, westerndigital:inand_ix_em132_firmware, westerndigital:inand_ix_em132_xi_firmware\n[E1] NVD description\n(((\nWestern Digital has identified a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe. The RPMB protocol is specified by industry standards bodies and is implemented by storage devices from multiple vendors to assist host systems in securing trusted firmware. Several scenarios have been identified in which the RPMB state may be affected by an attacker without the knowledge of the trusted component that uses the RPMB feature.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "multi-maker list",
+     "as_unknown": false,
+     "letter": "A",
+     "passage_id": "E1",
+     "quote": "Western Digital has identified a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[AS evidence: multi-maker list] AS step 2, cross-vendor specification: the flaw is in RPMB as \"specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe\", and the CVE lists products from two makers (Trusted Firmware OP-TEE, Western Digital iNAND) -> Architectural.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe ... storage devices from multiple vendors",
+     "sheet_quote_status": "verbatim-in-segments"
+    },
+    "ES": {
+     "capec_context": "CAPEC: High, context only",
+     "content_type": "descriptive analysis only",
+     "letter": "T",
+     "quote_basis": "omitted",
+     "reason": "ES: descriptive analysis only | the Western Digital and CERT advisories describe attack scenarios but report no demonstration and give no PoC | WD advisory, CERT note -> Theoretical. [CAPEC: High, context only]",
+     "sheet_label_status": "verified",
+     "sheet_quote": "no NVD \"Exploit\" tag (refs are CERT + WD advisory, not Exploit), not in KEV, no vendor E: field, no public PoC found.\nSource 8 (CAPEC): NVD CWE = CWE-294 \"Authentication Bypass by Capture-replay.\" CWE-294 is in the rubric's \"Demonstrated, direct mapping\" list. → Demonstrated.\n(Also supported: CERT lists the attack scenarios as identified/verified by Western Digital researchers, and vumetric shows CWE-294's CAPEC patterns — Session Replay etc. — all Demonstrable.)",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "Western Digital has identified a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards for storage device interfaces, including all versions of eMMC, UFS, and NVMe.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL rule 2: a protocol-logic flaw in RPMB as implemented in storage and host trusted firmware; no silicon property is involved -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "a security vulnerability in the Replay Protected Memory Block (RPMB) protocol as specified in multiple standards ... implemented by storage devices",
+     "sheet_quote_status": "verbatim-in-segments"
+    },
+    "MS": {
+     "letter": "M",
+     "ms_tag": "not-vendor-delivered",
+     "new_device_fix": false,
+     "passage_id": "E3",
+     "quote": "Updates should be provided by vendors of host systems which rely on the RPMB feature",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: not-vendor-delivered] MS rule 3 coverage test: Western Digital says \"Updates should be provided by vendors of host systems which rely on the RPMB feature\"; the named products get mitigation guidance, not a fix -> Mitigated.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "WD: 'Updates should be provided by vendors of host systems which rely on the RPMB feature' ... hosts 'may address these vulnerabilities by incorporating specific mitigations'",
+     "sheet_quote_status": "quoted-passages"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "Several scenarios have been identified in which the RPMB state may be affected by an attacker without the knowledge of the trusted component that uses the RPMB feature.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[PAD tag: depth-unknown] PAD rule 3: the advisory names no physical action or interface -> computed Transient, Low confidence.",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "Several scenarios have been identified in which the RPMB state may be affected by an attacker (no physical actions stated)",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2020-13466",
+   "evidence_sha256": "643178f25bd5d40582e50435fd4e8268251b21ecee3a9a20b8bcf644f0ccca51",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13466\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): st:stm32f103_firmware\n[E1] NVD description\n(((\nSTMicroelectronics STM32F103 devices through 2020-05-20 allow physical attackers to execute arbitrary code via a power glitch and a specific flash patch/breakpoint unit configuration.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13466\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): st:stm32f103_firmware\n[E1] NVD description\n(((\nSTMicroelectronics STM32F103 devices through 2020-05-20 allow physical attackers to execute arbitrary code via a power glitch and a specific flash patch/breakpoint unit configuration.\n)))\n[E2] https://github.com/M3m3M4n/STM32F1_firmware_read_bypasses\n(((\nGitHub repository: M3m3M4n/STM32F1_firmware_read_bypasses\nDescription: Study of STM32F1 flash read protection bypass methods\nCreated: 2021-12-10T08:52:54Z; last push: 2022-01-28T08:09:08Z; stars: 4; fork: False\n\nFiles (22):\n- .gitmodules (312 bytes)\n- Binaries/cve_2020_8004_dump_truncated.bin (109568 bytes)\n- Binaries/gnuk_orig.bin (115712 bytes)\n- Binaries/gnuk_orig_truncated.bin (109568 bytes)\n- CVE-2020-13466/cve-2020-13466-1.md (4852 bytes)\n- CVE-2020-13466/cve-2020-13466-2.md (4764 bytes)\n- CVE-2020-13466/imgs/1st_setup.svg (4191226 bytes)\n- CVE-2020-13466/imgs/2nd_setup.svg (4178572 bytes)\n- CVE-2020-13466/imgs/2nd_setup_.jpg (282118 bytes)\n- CVE-2020-13466/imgs/FP_CTRL_1.png (25438 bytes)\n- CVE-2020-13466/imgs/FP_CTRL_2.png (44560 bytes)\n- CVE-2020-13466/imgs/FP_REMAP.png (85525 bytes)\n- CVE-2020-13466/imgs/caps.jpg (1344753 bytes)\n- CVE-2020-13466/imgs/shell_on.png (26846 bytes)\n- CVE-2020-13466/imgs/waveform_cap_removed.png (42607 bytes)\n- CVE-2020-13466/src/bluepill_controller.c (8433 bytes)\n- CVE-2020-8004/cve-2020-8004.md (15716 bytes)\n- CVE-2020-8004/imgs/poc_vtor_1.png (44018 bytes)\n- CVE-2020-8004/imgs/poc_vtor_2.png (18973 bytes)\n- CVE-2020-8004/imgs/stm32_progmanual_table_41.png (58836 bytes)\n- CVE-2020-8004/openocd.py.patch (800 bytes)\n- README.md (239 bytes)\n\n----- README -----\n# Study of STM32F1 flash read protection bypass methods\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13466\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): st:stm32f103_firmware\n[E1] NVD description\n(((\nSTMicroelectronics STM32F103 devices through 2020-05-20 allow physical attackers to execute arbitrary code via a power glitch and a specific flash patch/breakpoint unit configuration.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13466\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): st:stm32f103_firmware\n[E1] NVD description\n(((\nSTMicroelectronics STM32F103 devices through 2020-05-20 allow physical attackers to execute arbitrary code via a power glitch and a specific flash patch/breakpoint unit configuration.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13466\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): st:stm32f103_firmware\n[E1] NVD description\n(((\nSTMicroelectronics STM32F103 devices through 2020-05-20 allow physical attackers to execute arbitrary code via a power glitch and a specific flash patch/breakpoint unit configuration.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "catalog part",
+     "as_unknown": false,
+     "letter": "A",
+     "passage_id": "E1",
+     "quote": "STMicroelectronics STM32F103 devices",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[AS evidence: catalog part] AS rule 2: the flaw is in the STM32F103 chip itself (the CVE names \"STMicroelectronics STM32F103 devices\"), a catalog MCU that STMicroelectronics sells by part number to device makers -> Architectural.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "STMicroelectronics STM32F103 devices",
+     "sheet_quote_status": "verbatim"
+    },
+    "ES": {
+     "content_type": "released exploit code",
+     "letter": "W",
+     "quote_basis": "omitted",
+     "reason": "ES: released exploit code | the paper states \"Supplementary material and code is available\" for its PoCs, and a public repository reproduces this CVE | arxiv.org/pdf/2008.09710 (read 2026-11-10) -> Weaponized (3a). A released runnable tool lifts a fault-injection attack above Demonstrated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Paper supplementary material: 'code, as well as binaries, for the reproduction of all Proofs-of-Concepts'; GitHub M3m3M4n/STM32F1_firmware_read_bypasses reproduces CVE-2020-13466",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "H",
+     "quote_basis": "omitted",
+     "reason": "HL rule 1: the root is the chip's behaviour under a supply glitch; the paper states \"fixing these issues requires a new hardware revision\" -> Hardware.",
+     "root_unpatchable": true,
+     "sheet_label_status": "verified",
+     "sheet_quote": "via a power glitch and a specific flash patch/breakpoint unit configuration (FPB state survives the glitch; paper recommends fix in an updated hardware revision)",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "unknown",
+     "new_device_fix": false,
+     "quote_basis": "omitted",
+     "reason": "[MS tag: unknown] [root-unpatchable] MS rule 1: the paper states \"fixing these issues requires a new hardware revision\" and \"Most likely, no bullet-proof firmware-based workarounds exist\", and gives no countermeasure for deployed parts; it reports a coordinated disclosure but no vendor outcome -> computed Unremediated, not confirmed. Same decision as its sibling CVE-2020-13468 from the same paper.",
+     "root_unpatchable": true,
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "\"fixing these issues requires a new hardware revision\"; \"Most likely, no bullet-proof firmware-based workarounds exist for all those vulnerabilities.\" (arxiv 2008.09710)",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "E",
+     "passage_id": "E1",
+     "quote": "STMicroelectronics STM32F103 devices through 2020-05-20 allow physical attackers to execute arbitrary code via a power glitch and a specific flash patch/breakpoint unit configuration.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "PAD rule 4: an active glitch on the chip's supply needs the chip reached on the board -> Extended.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "allow physical attackers to execute arbitrary code via a power glitch ... (paper: attack board controls the Reset, BOOT, and power supply signals)",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2023-35818",
+   "evidence_sha256": "4cdc411782fe9c88af3c02f771b6f359ee1d0c42c35d0fc85515d50899d7e853",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2023-35818\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): espressif:esp-eye_firmware, espressif:esp32-d0wd-v3_firmware, espressif:esp32-d0wdr2-v3_firmware, espressif:esp32-devkitc_firmware, espressif:esp32-devkitm-1_firmware, espressif:esp32-mini-1_firmware, espressif:esp32-mini-1u_firmware, espressif:esp32-pico-d4_firmware (+14 more)\n[E1] NVD description\n(((\nAn issue was discovered on Espressif ESP32 3.0 (ESP32_rev300 ROM) devices. An EMFI attack on ECO3 provides the attacker with a capability to influence the PC value at the CPU context level, regardless of Secure Boot and Flash Encryption status. By using this capability, the attacker can exploit another behavior in the chip to gain unauthorized access to the ROM download mode. Access to ROM download mode may be further exploited to read the encrypted flash content in cleartext format or execute stub code.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2023-35818\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): espressif:esp-eye_firmware, espressif:esp32-d0wd-v3_firmware, espressif:esp32-d0wdr2-v3_firmware, espressif:esp32-devkitc_firmware, espressif:esp32-devkitm-1_firmware, espressif:esp32-mini-1_firmware, espressif:esp32-mini-1u_firmware, espressif:esp32-pico-d4_firmware (+14 more)\n[E1] NVD description\n(((\nAn issue was discovered on Espressif ESP32 3.0 (ESP32_rev300 ROM) devices. An EMFI attack on ECO3 provides the attacker with a capability to influence the PC value at the CPU context level, regardless of Secure Boot and Flash Encryption status. By using this capability, the attacker can exploit another behavior in the chip to gain unauthorized access to the ROM download mode. Access to ROM download mode may be further exploited to read the encrypted flash content in cleartext format or execute stub code.\n)))\n[E2] https://www.espressif.com/sites/default/files/advisory_downloads/AR2023-005%20Security%20Advisory%20Concerning%20Bypassing%20Secure%20Boot%20and%20Flash%20Encryption%20Using%20EMFI%20EN.pdf\n(((\nSecurity researchers from the company Raelize and Technology Innovation\nInstitute (TII) reported a new vulnerability using EMFI (Electro Magnetic Fault\nInjection) attack on ESP32 Chip Revision v3.0. Using the EMFI technique, the\nexecution flow in ESP32 can be changed in a controlled way to jump directly into\n)))\n[E3] https://www.espressif.com/sites/default/files/advisory_downloads/AR2023-005%20Security%20Advisory%20Concerning%20Bypassing%20Secure%20Boot%20and%20Flash%20Encryption%20Using%20EMFI%20EN.pdf\n(((\nFlash Encryption, researchers carefully used the debug information from ROM\nserial logs, and iteratively found the way to inject the arbitrary address into CPU\nPC to reproduce the attack.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2023-35818\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): espressif:esp-eye_firmware, espressif:esp32-d0wd-v3_firmware, espressif:esp32-d0wdr2-v3_firmware, espressif:esp32-devkitc_firmware, espressif:esp32-devkitm-1_firmware, espressif:esp32-mini-1_firmware, espressif:esp32-mini-1u_firmware, espressif:esp32-pico-d4_firmware (+14 more)\n[E1] NVD description\n(((\nAn issue was discovered on Espressif ESP32 3.0 (ESP32_rev300 ROM) devices. An EMFI attack on ECO3 provides the attacker with a capability to influence the PC value at the CPU context level, regardless of Secure Boot and Flash Encryption status. By using this capability, the attacker can exploit another behavior in the chip to gain unauthorized access to the ROM download mode. Access to ROM download mode may be further exploited to read the encrypted flash content in cleartext format or execute stub code.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2023-35818\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): espressif:esp-eye_firmware, espressif:esp32-d0wd-v3_firmware, espressif:esp32-d0wdr2-v3_firmware, espressif:esp32-devkitc_firmware, espressif:esp32-devkitm-1_firmware, espressif:esp32-mini-1_firmware, espressif:esp32-mini-1u_firmware, espressif:esp32-pico-d4_firmware (+14 more)\n[E1] NVD description\n(((\nAn issue was discovered on Espressif ESP32 3.0 (ESP32_rev300 ROM) devices. An EMFI attack on ECO3 provides the attacker with a capability to influence the PC value at the CPU context level, regardless of Secure Boot and Flash Encryption status. By using this capability, the attacker can exploit another behavior in the chip to gain unauthorized access to the ROM download mode. Access to ROM download mode may be further exploited to read the encrypted flash content in cleartext format or execute stub code.\n)))\n[E2] https://www.espressif.com/sites/default/files/advisory_downloads/AR2023-005%20Security%20Advisory%20Concerning%20Bypassing%20Secure%20Boot%20and%20Flash%20Encryption%20Using%20EMFI%20EN.pdf\n(((\nfind and target specific spatial and temporal locations on the chip. The success\nrate is low, which is a deterrent for attackers.\n\nMitigation\n\nThere is no immediate mitigation available for this issue. Here are a few general\nrecommendations to follow:\n\nThese attacks need substantial effort, advanced skills, expensive and\nsophisticated lab equipment to be carried out successfully on a device. If each\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2023-35818\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): espressif:esp-eye_firmware, espressif:esp32-d0wd-v3_firmware, espressif:esp32-d0wdr2-v3_firmware, espressif:esp32-devkitc_firmware, espressif:esp32-devkitm-1_firmware, espressif:esp32-mini-1_firmware, espressif:esp32-mini-1u_firmware, espressif:esp32-pico-d4_firmware (+14 more)\n[E1] NVD description\n(((\nAn issue was discovered on Espressif ESP32 3.0 (ESP32_rev300 ROM) devices. An EMFI attack on ECO3 provides the attacker with a capability to influence the PC value at the CPU context level, regardless of Secure Boot and Flash Encryption status. By using this capability, the attacker can exploit another behavior in the chip to gain unauthorized access to the ROM download mode. Access to ROM download mode may be further exploited to read the encrypted flash content in cleartext format or execute stub code.\n)))\n[E2] https://www.espressif.com/sites/default/files/advisory_downloads/AR2023-005%20Security%20Advisory%20Concerning%20Bypassing%20Secure%20Boot%20and%20Flash%20Encryption%20Using%20EMFI%20EN.pdf\n(((\nEMFI is a class of Side Channel Attack which can alter the embedded device\nbehavior by electromagnetic pulses. Using this technique, a sufficiently strong\nelectromagnetic field is applied on the chip surface with the help of an active probe,\nwhich may cause fault on the memory surface and thus changing the value held\nby memory. In some cases, the chip metal shield is also removed to improve the\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "catalog part",
+     "as_unknown": false,
+     "letter": "A",
+     "quote_basis": "omitted",
+     "reason": "[AS evidence: catalog part] AS rule 2: the flaw is in ESP32 v3.0 silicon; the CVE lists Espressif chip and module part numbers (esp32-d0wd-v3, esp32-pico, modules) sold to device makers -> Architectural.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Espressif ESP32 3.0 ... esp32-d0wd-v3, esp32-pico ... modules",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "demonstration on the named product, fault injection",
+     "letter": "D",
+     "passage_id": "E2",
+     "quote": "reported a new vulnerability using EMFI",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: demonstration on the named product, fault injection | Espressif AR2023-005: researchers from Raelize and TII \"reported a new vulnerability using EMFI ... on ESP32 Chip Revision v3.0\" and \"iteratively found the way ... to reproduce the attack\" | Espressif AR2023-005 (pasted 2026-11-10) -> Demonstrated (6a). Fault injection with no released tool, so not Weaponized.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "WOOT '24 paper + slides; Espressif AR2023-005 acknowledges and paid a bug bounty.",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "H",
+     "passage_id": "E1",
+     "quote": "An EMFI attack on ECO3 provides the attacker with a capability to influence the PC value at the CPU context level, regardless of Secure Boot and Flash Encryption status.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL rule 1: the root is the silicon's susceptibility to EM fault injection; no code defect is identified -> Hardware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "An EMFI attack on ECO3 provides the attacker with a capability to influence the PC value ... ESP32_rev300 ROM",
+     "sheet_quote_status": "verbatim-in-segments"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "declined",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "There is no immediate mitigation available for this issue.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: declined] MS rule 1: root-unpatchable (silicon fault-injection susceptibility and ROM UART Download entry point on ESP32 v3.0/v3.1). Espressif AR2023-005 states \"There is no immediate mitigation available for this issue\"; the countermeasures it mentions are in newer chips (ESP32-S2, C3, S3), which the new-device rule does not count -> Unremediated. Note: Espressif recommends provisioning each device with a unique secret key so the attack cannot scale across a product line; this limits blast radius but does not hinder the attack on a device, and keys burned into one-time eFuses cannot be changed on units already shipped, so it is not scored as a mitigation. Attributes: root-unpatchable; new-device-fix.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "Espressif AR2023-005 (mitigation guidance); \"purely in hardware\" root means the ROM can't be\nrepatched on shipped chips.",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "E",
+     "passage_id": "E2",
+     "quote": "electromagnetic field is applied on the chip surface with the help of an active probe,",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "PAD rule 4: an active EM probe on the chip's package needs the chip reached -> Extended. The advisory's word \"semi-invasive\" is not the Invasive level.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "An EMFI attack on ECO3 ... (advisory: EM field applied 'with the help of an active probe' on the chip surface; 'semi-invasive')",
+     "sheet_quote_status": "quoted-passages"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2025-47822",
+   "evidence_sha256": "8506e82378de808e56d564fc547e081f978fdbb2c7776c5c60554e3374ee60b9",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-47822\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): flocksafety:license_plate_reader_firmware\n[E1] NVD description\n(((\nFlock Safety LPR (License Plate Reader) devices with firmware through 2.2 have an on-chip debug interface with improper access control.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-47822\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): flocksafety:license_plate_reader_firmware\n[E1] NVD description\n(((\nFlock Safety LPR (License Plate Reader) devices with firmware through 2.2 have an on-chip debug interface with improper access control.\n)))\n[E2] https://gainsec.com/2025/06/19/grounded-flight-device-2-root-shell-on-flock-safetys-falcon-sparrow-automated-license-plate-reader/\n(((\nadb install Magisk-v23.0.apk\n\n22. Use ‘scrcpy’ to mirror the ALPR and open the Magisk app. Within an ‘adb shell’ type ‘su’ and grant forever when prompted in Magisk.\n\n23. Congrats you’re now root. Ofc, ‘whoami’ and then setenforce 0 to set selinux to permissive.\n\nA little taste for what’s to come!\n\nView all my write-ups in regards to my Flock Safety Security Research:\n)))\n[E3] https://gainsec.com/2025/06/19/bird-hunting-season-security-research-on-flock-safety-anti-crime-systems/\n(((\nJune 19, 2025August 1, 2026\n\nAll research was performed against a unit I owned and we did not and do not have any intention of disrupting any existing infrastructure. All disclosures are intended for research purposes only, on devices the researcher owns.\n\nThis is a introduction and overview post to give some background on the organization and their devices before jumping into the three devices I published about.\n)))\n[E4] https://gainsec.com/2025/06/19/grounded-flight-device-2-root-shell-on-flock-safetys-falcon-sparrow-automated-license-plate-reader/\n(((\nGrounded Flight - Device 2: Root Shell on Flock Safety's Falcon/Sparrow Automated License Plate Reader - GainSec\n\nSkip to content\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-47822\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): flocksafety:license_plate_reader_firmware\n[E1] NVD description\n(((\nFlock Safety LPR (License Plate Reader) devices with firmware through 2.2 have an on-chip debug interface with improper access control.\n)))\n[E2] https://gainsec.com/2025/06/19/grounded-flight-device-2-root-shell-on-flock-safetys-falcon-sparrow-automated-license-plate-reader/\n(((\nVulnerability 2:\n\nSecure Boot is Disabled – CVE-2025-47822\n\nCWE-1326: Missing Immutable Root of Trust in Hardware or CWE-347: Improper Verification\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-47822\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): flocksafety:license_plate_reader_firmware\n[E1] NVD description\n(((\nFlock Safety LPR (License Plate Reader) devices with firmware through 2.2 have an on-chip debug interface with improper access control.\n)))\n[E2] https://www.flocksafety.com/articles/gunshot-detection-and-license-plate-reader-security-alert\n(((\nWe have not at this time determined a need to remediate devices currently deployed. Flock will address these vulnerabilities through a combination of Over the Air Updates and improved factory settings for new devices starting today, in Q2 2025.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-47822\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): flocksafety:license_plate_reader_firmware\n[E1] NVD description\n(((\nFlock Safety LPR (License Plate Reader) devices with firmware through 2.2 have an on-chip debug interface with improper access control.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "P",
+     "quote_basis": "omitted",
+     "reason": "AS rule 3: the CVE names one vendor's product line (Falcon, Sparrow) -> Product.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Flock Safety LPR (Falcon, Sparrow) devices with firmware through 2.2",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "numbered reproduction procedure plus released loader, logical attack",
+     "letter": "W",
+     "passage_id": "E2",
+     "quote": "Congrats you’re now root.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: numbered reproduction procedure plus released loader, logical attack | the write-up gives a 23-step procedure with exact edl/adb/magisk commands ending \"Congrats you're now root\", states \"All research was performed against a unit I owned\", and publishes the firehose loader (github.com/GainSec/flock-safety-falcon-sparrow-alpr-edl-firehose/blob/main/ALPR-DDR-FIREHOSE.mbn) | gainsec.com \"Grounded Flight - Device 2\" (read 2026-11-10) -> Weaponized (3b, with a released artifact). Not side-channel/FI.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "The GainSec writeup is a complete step-by-step root recipe: exact fastboot/EDL/adb commands, the\nmodified cmdline (init=/bin/sh), the full Magisk-v23 rooting procedure (23 numbered steps), AND a\npublic firehose/loader on GitHub (github.com/GainSec/flock-safety-falcon-sparrow-alpr-edl-firehose).\nThat is unambiguously source 4 — a public, reproducible exploit toolchain, not just a bug writeup",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E2",
+     "quote": "Secure Boot is Disabled – CVE-2025-47822",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL key distinction (root of trust): the SoC supports secure boot but it is disabled and the bootloader is unlocked; a provisioning/configuration defect -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "The device's bootloader is in an unlocked state ... Secure Boot is Disabled",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "declined",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "We have not at this time determined a need to remediate devices currently deployed. Flock will address these vulnerabilities through a combination of Over the Air Updates and improved factory settings for new devices starting today, in Q2 2025.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: declined] MS (new-device rule): the only fix is 'improved factory settings for new devices', which does not count; Flock states it has 'not at this time determined a need to remediate devices currently deployed' -> Unremediated. Note: vendor acknowledged the flaw and fixed new units. Note (vendor article read 2026-11-10): the same paragraph says Flock \"will address these vulnerabilities through a combination of Over the Air Updates and improved factory settings for new devices\"; it is unclear whether the OTA updates are meant for deployed units. If they are, the tag is fix-pending; the level is Unremediated either way.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "Flock: 'Over the Air Updates' and 'improved factory settings for new devices' ... 'not at this time determined a need to remediate devices currently deployed'",
+     "sheet_quote_status": "quoted-passages"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "E",
+     "quote_basis": "omitted",
+     "reason": "PAD rule 0 (shallowest path) + rule 2: the write-up says the camera must be opened to reach an on-board port; that path is Extended. (A deeper path on boards without the port also exists; the shallowest is scored.)",
+     "sheet_label_status": "verified",
+     "sheet_quote": "A batch that includes a micro-usb port and one that has the micro-usb unpopulated ... you'll\nneed to ... solder on a micro-usb to get it going on the carrier board that doesn't have the port.",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2026-1410",
+   "evidence_sha256": "0af1e75e5da51d9fe32b95b0a018ec7f43ba43a3c3582df863f7ac407c1bc674",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1410\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.4)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA vulnerability was detected in Beetel 777VR1 up to 01.00.09/01.00.09_55. Impacted is an unknown function of the component UART Interface. The manipulation results in missing authentication. An attack on the physical device is feasible. This attack is characterized by high complexity. The exploitability is considered difficult. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1410\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.4)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA vulnerability was detected in Beetel 777VR1 up to 01.00.09/01.00.09_55. Impacted is an unknown function of the component UART Interface. The manipulation results in missing authentication. An attack on the physical device is feasible. This attack is characterized by high complexity. The exploitability is considered difficult. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1410\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.4)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA vulnerability was detected in Beetel 777VR1 up to 01.00.09/01.00.09_55. Impacted is an unknown function of the component UART Interface. The manipulation results in missing authentication. An attack on the physical device is feasible. This attack is characterized by high complexity. The exploitability is considered difficult. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1410\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.4)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA vulnerability was detected in Beetel 777VR1 up to 01.00.09/01.00.09_55. Impacted is an unknown function of the component UART Interface. The manipulation results in missing authentication. An attack on the physical device is feasible. This attack is characterized by high complexity. The exploitability is considered difficult. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1410\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.4)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA vulnerability was detected in Beetel 777VR1 up to 01.00.09/01.00.09_55. Impacted is an unknown function of the component UART Interface. The manipulation results in missing authentication. An attack on the physical device is feasible. This attack is characterized by high complexity. The exploitability is considered difficult. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n[E2] https://gist.github.com/raghav20232023/96a6b13ab00c493d21362e744627ea9f\n(((\nThe BEETEL 777VR1 router is widely deployed in India in residential and small-enterprise environments by ISPs. Due to its prevalence and default configurations, successful exploitation impacts a large number of installations.\n\nPreconditions\n\nPhysical access to the device UART interface\n\nAbility to interrupt the boot process during startup\n\nDevice running an affected firmware version\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "I",
+     "passage_id": "E1",
+     "quote": "Beetel 777VR1",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "AS rule 4: one model (Beetel 777VR1) -> Isolated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Beetel 777VR1",
+     "sheet_quote_status": "verbatim"
+    },
+    "ES": {
+     "content_type": "demonstration on the named product",
+     "letter": "D",
+     "quote_basis": "omitted",
+     "reason": "ES: demonstration on the named product | the gist Evidence screenshot shows the unauthenticated UART boot console reached on the Beetel 777VR1 (RTL8685S loader, <RTL867X> prompt, help command list) after interrupting boot | gist 96a6b13a (screenshot pasted 2026-11-10) -> Demonstrated (6a). Screenshots, not a released tool, so not Weaponized.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD reference tagged Exploit: gist raghav20232023/96a6b13a... [Exploit]",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "component UART Interface. The manipulation results in missing authentication.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "HL key distinction (debug interfaces): the UART boot console lacks authentication, a firmware/configuration gate -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "component UART Interface. The manipulation results in missing authentication.",
+     "sheet_quote_status": "verbatim"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "no-response",
+     "new_device_fix": false,
+     "passage_id": "E1",
+     "quote": "The vendor was contacted early about this disclosure but did not respond in any way.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[MS tag: no-response] MS rule 4, researcher evidence: the CVE record documents a disclosure attempt (\"The vendor was contacted early about this disclosure but did not respond in any way\") -> Unremediated. Label status: unconfirmed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "unconfirmed",
+     "sheet_quote": "The vendor was contacted early about this disclosure but did not respond in any way.",
+     "sheet_quote_status": "verbatim"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E2",
+     "quote": "Physical access to the device UART interface",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[PAD tag: depth-unknown] PAD rule 3: the researcher gist says only \"Physical access to the device UART interface\" and does not say where the UART is (board pads/header or an exposed port), read 2026-11-10 -> computed Transient, Low confidence (not a verified label).",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "\"Physical access to the device UART interface\" (researcher gist)",
+     "sheet_quote_status": "quoted-passages"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2025-24200",
+   "evidence_sha256": "8b769263df0b5e34f96ed1261b3c6ecd1bc5edff8862775a79a63b98c644619d",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-24200\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N (base 6.1)\nAffected products (NVD CPE): apple:ipados, apple:iphone_os\n[E1] NVD description\n(((\nAn authorization issue was addressed with improved state management. This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5. A physical attack may disable USB Restricted Mode on a locked device. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-24200\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N (base 6.1)\nAffected products (NVD CPE): apple:ipados, apple:iphone_os\n[E1] NVD description\n(((\nAn authorization issue was addressed with improved state management. This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5. A physical attack may disable USB Restricted Mode on a locked device. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-24200\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N (base 6.1)\nAffected products (NVD CPE): apple:ipados, apple:iphone_os\n[E1] NVD description\n(((\nAn authorization issue was addressed with improved state management. This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5. A physical attack may disable USB Restricted Mode on a locked device. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-24200\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N (base 6.1)\nAffected products (NVD CPE): apple:ipados, apple:iphone_os\n[E1] NVD description\n(((\nAn authorization issue was addressed with improved state management. This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5. A physical attack may disable USB Restricted Mode on a locked device. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-24200\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N (base 6.1)\nAffected products (NVD CPE): apple:ipados, apple:iphone_os\n[E1] NVD description\n(((\nAn authorization issue was addressed with improved state management. This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5. A physical attack may disable USB Restricted Mode on a locked device. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "P",
+     "passage_id": "E1",
+     "quote": "This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "AS rule 3: one vendor's operating system shared across its device lines -> Product.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "iOS and iPadOS 15.8.4, 16.7.11, 18.3.1, iPadOS 17.7.5",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "CISA KEV listing",
+     "letter": "A",
+     "passage_id": "E1",
+     "quote": "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: CISA KEV listing | \"In CISA KEV: Yes\"; Apple also says it \"may have been exploited\" | CISA KEV catalog -> Active (source 1).",
+     "sheet_label_status": "verified",
+     "sheet_quote": "In CISA KEV (catalog 2026.10.21): Yes",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "An authorization issue was addressed with improved state management.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL rule 2: an authorization/state-management defect in the operating system -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "An authorization issue was addressed with improved state management (iOS/iPadOS)",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "F",
+     "ms_tag": "direct",
+     "new_device_fix": false,
+     "passage_id": "E1",
+     "quote": "This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: direct] MS rule 3: the description says \"This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 and iPadOS 16.7.11, iOS 18.3.1 and iPadOS 18.3.1, iPadOS 17.7.5\", fixed versions for every named branch -> Fixed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "This issue is fixed in iOS 15.8.4 and iPadOS 15.8.4, iOS 16.7.11 ... iOS 18.3.1",
+     "sheet_quote_status": "verbatim-in-segments"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "A physical attack may disable USB Restricted Mode on a locked device.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "PAD rule 2: the attack uses the device's external port on a locked device; no disassembly -> Transient.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "A physical attack may disable USB Restricted Mode on a locked device.",
+     "sheet_quote_status": "verbatim"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2024-45678",
+   "evidence_sha256": "7a2ce6e59accc61b4043fc9923bd9ed9f5796b529fb322c3c7588cacad9f0615",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2024-45678\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.2)\nAffected products (NVD CPE): yubico:security_key_c_nfc_by_yubico_firmware, yubico:security_key_nfc_by_yubico_firmware, yubico:yubihsm_2_fips_firmware, yubico:yubihsm_2_firmware, yubico:yubikey_5_nano_fips_firmware, yubico:yubikey_5_nano_firmware, yubico:yubikey_5_nfc_fips_firmware, yubico:yubikey_5_nfc_firmware (+10 more)\n[E1] NVD description\n(((\nYubico YubiKey 5 Series devices with firmware before 5.7.0 and YubiHSM 2 devices with firmware before 2.4.0 allow an ECDSA secret-key extraction attack (that requires physical access and expensive equipment) in which an electromagnetic side channel is present because of a non-constant-time modular inversion for the Extended Euclidean Algorithm, aka the EUCLEAK issue. Other uses of an Infineon cryptographic library may also be affected.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2024-45678\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.2)\nAffected products (NVD CPE): yubico:security_key_c_nfc_by_yubico_firmware, yubico:security_key_nfc_by_yubico_firmware, yubico:yubihsm_2_fips_firmware, yubico:yubihsm_2_firmware, yubico:yubikey_5_nano_fips_firmware, yubico:yubikey_5_nano_firmware, yubico:yubikey_5_nfc_fips_firmware, yubico:yubikey_5_nfc_firmware (+10 more)\n[E1] NVD description\n(((\nYubico YubiKey 5 Series devices with firmware before 5.7.0 and YubiHSM 2 devices with firmware before 2.4.0 allow an ECDSA secret-key extraction attack (that requires physical access and expensive equipment) in which an electromagnetic side channel is present because of a non-constant-time modular inversion for the Extended Euclidean Algorithm, aka the EUCLEAK issue. Other uses of an Infineon cryptographic library may also be affected.\n)))\n[E2] https://ninjalab.io/eucleak/\n(((\nThis document shows how – finding a JavaCard open platform (the Feitian A22) based on a similar Infineon SLE78 – we understood the Infineon ECDSA implementation, found a side-channel vulnerability and designed a practical side-channel attack. The attack is then demonstrated on a YubiKey 5Ci. Finally, we show that the vulnerability extends to the more recent Infineon Optiga Trust M and Infineon Optiga TPM security microcontrollers.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2024-45678\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.2)\nAffected products (NVD CPE): yubico:security_key_c_nfc_by_yubico_firmware, yubico:security_key_nfc_by_yubico_firmware, yubico:yubihsm_2_fips_firmware, yubico:yubihsm_2_firmware, yubico:yubikey_5_nano_fips_firmware, yubico:yubikey_5_nano_firmware, yubico:yubikey_5_nfc_fips_firmware, yubico:yubikey_5_nfc_firmware (+10 more)\n[E1] NVD description\n(((\nYubico YubiKey 5 Series devices with firmware before 5.7.0 and YubiHSM 2 devices with firmware before 2.4.0 allow an ECDSA secret-key extraction attack (that requires physical access and expensive equipment) in which an electromagnetic side channel is present because of a non-constant-time modular inversion for the Extended Euclidean Algorithm, aka the EUCLEAK issue. Other uses of an Infineon cryptographic library may also be affected.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2024-45678\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.2)\nAffected products (NVD CPE): yubico:security_key_c_nfc_by_yubico_firmware, yubico:security_key_nfc_by_yubico_firmware, yubico:yubihsm_2_fips_firmware, yubico:yubihsm_2_firmware, yubico:yubikey_5_nano_fips_firmware, yubico:yubikey_5_nano_firmware, yubico:yubikey_5_nfc_fips_firmware, yubico:yubikey_5_nfc_firmware (+10 more)\n[E1] NVD description\n(((\nYubico YubiKey 5 Series devices with firmware before 5.7.0 and YubiHSM 2 devices with firmware before 2.4.0 allow an ECDSA secret-key extraction attack (that requires physical access and expensive equipment) in which an electromagnetic side channel is present because of a non-constant-time modular inversion for the Extended Euclidean Algorithm, aka the EUCLEAK issue. Other uses of an Infineon cryptographic library may also be affected.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2024-45678\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.2)\nAffected products (NVD CPE): yubico:security_key_c_nfc_by_yubico_firmware, yubico:security_key_nfc_by_yubico_firmware, yubico:yubihsm_2_fips_firmware, yubico:yubihsm_2_firmware, yubico:yubikey_5_nano_fips_firmware, yubico:yubikey_5_nano_firmware, yubico:yubikey_5_nfc_fips_firmware, yubico:yubikey_5_nfc_firmware (+10 more)\n[E1] NVD description\n(((\nYubico YubiKey 5 Series devices with firmware before 5.7.0 and YubiHSM 2 devices with firmware before 2.4.0 allow an ECDSA secret-key extraction attack (that requires physical access and expensive equipment) in which an electromagnetic side channel is present because of a non-constant-time modular inversion for the Extended Euclidean Algorithm, aka the EUCLEAK issue. Other uses of an Infineon cryptographic library may also be affected.\n)))\n[E2] https://arstechnica.com/security/2024/09/yubikeys-are-vulnerable-to-cloning-attacks-thanks-to-newly-discovered-side-channel/\n(((\nOnce the measurement-taking is finished, the attacker would seal the chip in a new casing and return it to the victim.\n\nLeft: a YubiKey 5Ci intact; Right: the logic board found inside.\n\nNinjaLab\n\nLeft: a YubiKey 5Ci intact; Right: the logic board found inside.\n\nNinjaLab\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "catalog part",
+     "as_unknown": false,
+     "letter": "A",
+     "passage_id": "E1",
+     "quote": "Other uses of an Infineon cryptographic library may also be affected.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[AS evidence: catalog part] AS rule 2, built into the chip: the flaw is in the Infineon cryptographic library inside Infineon secure-element chips, which Infineon sells to device makers; Yubico is one buyer and the advisory notes \"Other uses of an Infineon cryptographic library may also be affected\" -> Architectural.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Other uses of an Infineon cryptographic library may also be affected.",
+     "sheet_quote_status": "verbatim"
+    },
+    "ES": {
+     "content_type": "demonstration on the named product, side channel",
+     "letter": "D",
+     "passage_id": "E2",
+     "quote": "The attack is then demonstrated on a YubiKey 5Ci.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: demonstration on the named product, side channel | NinjaLab: \"The attack is then demonstrated on a\" YubiKey 5Ci | ninjalab.io EUCLEAK paper -> Demonstrated (6a). Side channel with no released tool, so not Weaponized. Pointer: SSVC \"none\" is not evidence of absence.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NinjaLab: 'The attack is then demonstrated on a' YubiKey 5Ci; CWE-203 -> CWE-200 CAPEC High; no Exploit tag",
+     "sheet_quote_status": "quoted-passages",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "non-constant-time modular inversion",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL (mechanism): non-constant-time modular inversion in the Infineon crypto library, removed by replacing the library in firmware 5.7 (YSA-2024-03) -> Firmware (a leak that constant-time code removes). Keys not being field-updatable is recorded for MS rule 1, not HL.",
+     "root_unpatchable": true,
+     "sheet_label_status": "verified",
+     "sheet_quote": "non-constant-time modular inversion ... YubiKey 5 Series devices with firmware before 5.7.0 (YubiKey firmware cannot be updated in the field)",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "M",
+     "ms_tag": "vendor-mitigation",
+     "new_device_fix": true,
+     "quote_basis": "omitted",
+     "reason": "[MS tag: vendor-mitigation] [root-unpatchable] [new-device-fix] MS rule 1: YubiKey firmware cannot be updated in the field; the fixed library ships only in new keys (5.7.0), which never counts; Yubico YSA-2024-03 gives technical mitigations for deployed keys and no replacement programme -> Mitigated.",
+     "root_unpatchable": true,
+     "sheet_label_status": "verified",
+     "sheet_quote": "YubiKey firmware 5.7 (new devices) switches to Yubico's library; Yubico advisory gives mitigations for deployed keys",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "E",
+     "passage_id": "E2",
+     "quote": "Once the measurement-taking is finished, the attacker would seal the chip in a new casing and return it to the victim.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "PAD rule 2 + enclosure-destruction distinction: the plastic casing is removed to place an EM probe on the secure element; the chip package is not breached -> Extended.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "\"...using a hot air gun and a scalpel to remove the plastic key casing and expose the part of the logic board that acts as a secure element ... the attacker would seal the chip in a new casing and return it to the victim.\" (Ars Technica). The attack removes the plastic enclosure and EM-probes the secure element; the chip package itself is not decapsulated.",
+     "sheet_quote_status": "partial"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2025-27460",
+   "evidence_sha256": "21cd948ddba2dd685e7ab0217c870e77cb0699569281accb7ab4a2b66787ade5",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-27460\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): endress:meac300-fnade4_firmware\n[E1] NVD description\n(((\nThe hard drives of the device are not encrypted using a full volume encryption feature such as BitLocker. This allows an attacker with physical access to the device to use an alternative operating system to interact with the hard drives, completely circumventing the Windows login. The attacker can read from and write to all files on the hard drives.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-27460\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): endress:meac300-fnade4_firmware\n[E1] NVD description\n(((\nThe hard drives of the device are not encrypted using a full volume encryption feature such as BitLocker. This allows an attacker with physical access to the device to use an alternative operating system to interact with the hard drives, completely circumventing the Windows login. The attacker can read from and write to all files on the hard drives.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-27460\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): endress:meac300-fnade4_firmware\n[E1] NVD description\n(((\nThe hard drives of the device are not encrypted using a full volume encryption feature such as BitLocker. This allows an attacker with physical access to the device to use an alternative operating system to interact with the hard drives, completely circumventing the Windows login. The attacker can read from and write to all files on the hard drives.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-27460\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): endress:meac300-fnade4_firmware\n[E1] NVD description\n(((\nThe hard drives of the device are not encrypted using a full volume encryption feature such as BitLocker. This allows an attacker with physical access to the device to use an alternative operating system to interact with the hard drives, completely circumventing the Windows login. The attacker can read from and write to all files on the hard drives.\n)))\n[E2] https://www.sick.com/.well-known/csaf/white/2025/sca-2025-0008.pdf\n(((\n• Endress+Hauser MEAC300-FNADE4 all firmware versions\nMitigation for CVE-2025-27460\nDetails: Please make sure that you apply general security practices when operating the MEAC300-\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-27460\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): endress:meac300-fnade4_firmware\n[E1] NVD description\n(((\nThe hard drives of the device are not encrypted using a full volume encryption feature such as BitLocker. This allows an attacker with physical access to the device to use an alternative operating system to interact with the hard drives, completely circumventing the Windows login. The attacker can read from and write to all files on the hard drives.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "I",
+     "quote_basis": "omitted",
+     "reason": "AS rule 4: one product (MEAC300-FNADE4) -> Isolated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Products: endress:meac300-fnade4_firmware",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "letter": "T",
+     "quote_basis": "omitted",
+     "reason": "ES: no CVE-specific demonstration or exploit evidence found -> Theoretical. [CAPEC: High -- class-level context only, not scored; was Demonstrated under the old CAPEC fallback. Flag for sensitivity analysis.]",
+     "sheet_label_status": "verified",
+     "sheet_quote": "CWE-312 CAPEC High (CWE-326 Low); no Exploit tag",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "The hard drives of the device are not encrypted using a full volume encryption feature such as BitLocker.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "HL rule 2: full-volume encryption is not configured on the embedded PC's operating system, a configuration defect -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "The hard drives of the device are not encrypted using a full volume encryption feature such as BitLocker.",
+     "sheet_quote_status": "verbatim"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "advice-only",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "Please make sure that you apply general security practices",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: advice-only] MS rule 4: SCA-2025-0008 offers only 'apply general security practices' and no fixed version; generic advice is not a technical mitigation -> Unremediated.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "SCA-2025-0008: 'Please make sure that you apply general security practices when operating the MEAC300-FNADE4.' (no fixed version)",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "allows an attacker with physical access to the device to use an alternative operating system to interact with the hard drives",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[PAD tag: depth-unknown] PAD rule 3: the CVE says an attacker with physical access can \"use an alternative operating system\" but does not say how it is started (external media or removing the drives) -> computed Transient, Low confidence.",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "allows an attacker with physical access to the device to use an alternative operating system to interact with the hard drives",
+     "sheet_quote_status": "verbatim"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2019-19560",
+   "evidence_sha256": "64e55119d3ac54010bca81423b4b539308f212d5d71b1209f41d2c54de0be6c3",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-19560\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): harman:hermes\n[E1] NVD description\n(((\nAn authentication bypass in the debug interface in Mercedes-Benz HERMES 1.5 allows an attacker with physical access to device hardware to obtain system information.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-19560\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): harman:hermes\n[E1] NVD description\n(((\nAn authentication bypass in the debug interface in Mercedes-Benz HERMES 1.5 allows an attacker with physical access to device hardware to obtain system information.\n)))\n[E2] https://skygo.360.cn/archive/Security-Research-Report-on-Mercedes-Benz-Cars-en.pdf\n(((\n8 Operations N/A but fixed\n9 Head-Unit Reserved\n10 Backend N/A but fixed\n11 Backend CVE-2019-19558\n12 Backend N/A but fixed\n13 Backend N/A but fixed\n14 Backend N/A but fixed\n15 Backend N/A but fixed\n16 Backend N/A but fixed\n17 Backend & ISP N/A but fixed\n18 Backend N/A but fixed\n19 Backend N/A but fixed\nTable: Vulnerabilities found in this Research\n\n- 33 -\n\n7. Disclosure Timeline\nSky-Go Team follows the \"Responsible Disclosure\" and work together with Mercedes-Benz Security Team\non vulnerability fixing.\nIn the joint work for fixing the vulnerabilities Sky-Go Team shared valuable information on the findings. All\nvulnerabilities that allowed access were promptly fixed.\n\nAug 21, 2019: The findings reported to Daimler AG (360)\nAug 23, 2019: The services shutdown: preventing further effect on MB cars (Mercedes-Benz)\nAug 26, 2019: Initial fix (Mercedes-Benz)\nSep 12, 2019: All access vulnerabilities fixed (Mercedes-Benz)\nOct 23, 2019: Joint workshop (360 & Mercedes-Benz)\nFeb 28, 2020: RSA Conference Publication (360 & Mercedes-Benz)\nJuly 20, 2020: Research Report Publication (360)\n\n- 34 -\n\n8. Conclusion\nIn this report, we describe how to do a security research on connected cars. Based on Mercedes-Benz case,\nwe show that how we build a testbench and what analysis works we have done. Then we disclosed the\nvulnerabilities with limited detail due to security concerns.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-19560\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): harman:hermes\n[E1] NVD description\n(((\nAn authentication bypass in the debug interface in Mercedes-Benz HERMES 1.5 allows an attacker with physical access to device hardware to obtain system information.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-19560\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): harman:hermes\n[E1] NVD description\n(((\nAn authentication bypass in the debug interface in Mercedes-Benz HERMES 1.5 allows an attacker with physical access to device hardware to obtain system information.\n)))\n[E2] https://skygo.360.cn/archive/Security-Research-Report-on-Mercedes-Benz-Cars-en.pdf\n(((\nSky-Go Team follows the \"Responsible Disclosure\" and work together with Mercedes-Benz Security Team\non vulnerability fixing.\nIn the joint work for fixing the vulnerabilities Sky-Go Team shared valuable information on the findings. All\nvulnerabilities that allowed access were promptly fixed.\n\nAug 21, 2019: The findings reported to Daimler AG (360)\nAug 23, 2019: The services shutdown: preventing further effect on MB cars (Mercedes-Benz)\nAug 26, 2019: Initial fix (Mercedes-Benz)\nSep 12, 2019: All access vulnerabilities fixed (Mercedes-Benz)\nOct 23, 2019: Joint workshop (360 & Mercedes-Benz)\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-19560\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): harman:hermes\n[E1] NVD description\n(((\nAn authentication bypass in the debug interface in Mercedes-Benz HERMES 1.5 allows an attacker with physical access to device hardware to obtain system information.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "I",
+     "quote_basis": "omitted",
+     "reason": "AS rule 4: one telematics unit design (HERMES 1.5) -> Isolated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Mercedes-Benz HERMES 1.5 (harman:hermes)",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "researcher write-up, same work at a new address",
+     "letter": "T",
+     "quote_basis": "omitted",
+     "reason": "ES: researcher write-up, same work at a new address | the NVD reference (skygo.360.cn report) is dead; the same team's Black Hat USA 2020 white paper lists CVE-2019-19560 under HERMES as \"Reserved due to security concerns\" and gives no description. The paper reports results on HERMES and a genuine car, and locates a debug port, but does not state that the debug-interface authentication bypass in this CVE was carried out | i.blackhat.com/USA-20/.../us-20-Yan-...-wp.pdf (read 2026-11-10) -> Theoretical, Low. The NVD Exploit tag is not evidence. Demonstrated would be defensible only if a source ties a demonstrated result to this CVE.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Black Hat USA 2020 white paper (Sky-Go Team, 360 Group), CVE table, HERMES row 1: \"Reserved due to security concerns.\"",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "An authentication bypass in the debug interface in Mercedes-Benz HERMES 1.5",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "HL key distinction (debug interfaces): the authentication bypass is in the firmware gate on the debug interface -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "An authentication bypass in the debug interface in Mercedes-Benz HERMES 1.5",
+     "sheet_quote_status": "verbatim"
+    },
+    "MS": {
+     "letter": "P",
+     "ms_tag": "rollout-unverified",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "In the joint work for fixing the vulnerabilities Sky-Go Team shared valuable information on the findings. All\nvulnerabilities that allowed access were promptly fixed.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: rollout-unverified] MS rule 4: the researchers' Black Hat 2020 paper reports \"All vulnerabilities that allowed access were promptly fixed\" (timeline: \"Sep 12, 2019: All access vulnerabilities fixed (Mercedes-Benz)\"), but gives no version or delivery channel, and it is a researcher statement, not a vendor advisory -> Partly fixed, Low. Label status: unconfirmed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "unconfirmed",
+     "sheet_quote": "Black Hat USA 2020 white paper: \"All vulnerabilities that allowed access were promptly fixed.\"; \"Sep 12, 2019: All access vulnerabilities fixed (Mercedes-Benz)\"",
+     "sheet_quote_status": "quoted-passages"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "E",
+     "quote_basis": "omitted",
+     "reason": "PAD rule 2: the Sky-Go white paper places the HERMES debug port on the unit's PCB (\"the debug port of the chip in the mass-produced version of the PCB\", read 2026-11-10), so reaching it means opening the unit -> Extended.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Black Hat USA 2020 white paper 4.5: \"It is not easy to find the debug port of the chip in the mass-produced version of the PCB.\"",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2020-25082",
+   "evidence_sha256": "b652457cb4ed6c21a9a2c607deed7472765dcffb1ddbc3e5e6416ae2f7b6ffa2",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-25082\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N (base 3.8)\nAffected products (NVD CPE): nuvoton:npct75x_firmware\n[E1] NVD description\n(((\nAn attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-25082\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N (base 3.8)\nAffected products (NVD CPE): nuvoton:npct75x_firmware\n[E1] NVD description\n(((\nAn attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-25082\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N (base 3.8)\nAffected products (NVD CPE): nuvoton:npct75x_firmware\n[E1] NVD description\n(((\nAn attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-25082\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N (base 3.8)\nAffected products (NVD CPE): nuvoton:npct75x_firmware\n[E1] NVD description\n(((\nAn attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-25082\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N (base 3.8)\nAffected products (NVD CPE): nuvoton:npct75x_firmware\n[E1] NVD description\n(((\nAn attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "P",
+     "quote_basis": "omitted",
+     "reason": "AS rule 3: the vendor's TPM firmware (NPCT75x 7.2.x), a separately updated component -> Product.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Nuvoton TPM NPCT75x firmware",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "capec_context": "CAPEC: High, context only",
+     "content_type": "demonstration on a different product does not apply",
+     "letter": "T",
+     "quote_basis": "omitted",
+     "reason": "ES: demonstration on a different product does not apply | the TPM-Fail work found the Nuvoton chip not vulnerable, and no other source reports a demonstration on the NPCT75x | -> Theoretical (research clause a). [CAPEC: High, context only]",
+     "sheet_label_status": "verified",
+     "sheet_quote": "CWE-203 -> CWE-200 CAPEC High, Medium; TPM-Fail paper found the Nuvoton chip not vulnerable, so source 7 does not apply",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "An attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL key distinction (logic vs physical side channel): the root is an observable timing discrepancy in the ECDSA firmware code, which constant-time firmware (7.2.2.0) removes -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "because of an Observable Timing Discrepancy ... NPCT75x 7.2.x before 7.2.2.0",
+     "sheet_quote_status": "verbatim-in-segments"
+    },
+    "MS": {
+     "letter": "F",
+     "ms_tag": "upstream",
+     "new_device_fix": false,
+     "passage_id": "E1",
+     "quote": "An attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: upstream] MS rule 3: the CVE gives a fixed version (\"7.2.x before 7.2.2.0\"), and NVD CPE has an \"up to (excluding)\" range -> Fixed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "NPCT75x 7.2.x before 7.2.2.0; NVD CPE 'up to (excluding)'",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "An attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before 7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack against ECDSA, because of an Observable Timing Discrepancy.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[PAD tag: depth-unknown] PAD rule 3: the CVE says only \"an attacker with physical access\" can mount a timing side channel; no source says how the TPM is reached or measured -> computed Transient, Low confidence.",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "An attacker with physical access to Nuvoton Trusted Platform Module (NPCT75x 7.2.x before\n7.2.2.0) could extract an Elliptic Curve Cryptography (ECC) private key via a side-channel attack\nagainst ECDSA, because of an Observable Timing Discrepancy.\" (NVD/CVE)",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2026-1411",
+   "evidence_sha256": "b9061c35aceb49ccfb2e3bf6f03d210041fb52050241b1ae2a23306a12c64f61",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1411\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H (base 6.1)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA flaw has been found in Beetel 777VR1 up to 01.00.09/01.00.09_55. The affected element is an unknown function of the component UART Interface. This manipulation causes improper access controls. It is feasible to perform the attack on the physical device. The complexity of an attack is rather high. The exploitability is described as difficult. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1411\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H (base 6.1)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA flaw has been found in Beetel 777VR1 up to 01.00.09/01.00.09_55. The affected element is an unknown function of the component UART Interface. This manipulation causes improper access controls. It is feasible to perform the attack on the physical device. The complexity of an attack is rather high. The exploitability is described as difficult. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n[E2] https://gist.github.com/raghav20232023/ea6adcd6d1eca35683570a1094164bd3\n(((\nThe syntax for tftpbk (for backing up i.e. here extracting the firmware) here is :\n\ntftpbk [size] [clientip] [serverip] [filename]\n\n8 MB (0x800000): This is the industry standard for ISP-grade VDSL routers\n\nThe firmware was successfully extracted.\n\nAnalyzing extracted firmware using binwalk on tftp server machine:\n\nMitigation\n\nRemove or disable high-risk bootloader commands in production firmware\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1411\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H (base 6.1)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA flaw has been found in Beetel 777VR1 up to 01.00.09/01.00.09_55. The affected element is an unknown function of the component UART Interface. This manipulation causes improper access controls. It is feasible to perform the attack on the physical device. The complexity of an attack is rather high. The exploitability is described as difficult. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1411\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H (base 6.1)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA flaw has been found in Beetel 777VR1 up to 01.00.09/01.00.09_55. The affected element is an unknown function of the component UART Interface. This manipulation causes improper access controls. It is feasible to perform the attack on the physical device. The complexity of an attack is rather high. The exploitability is described as difficult. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2026-1411\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H (base 6.1)\nAffected products (NVD CPE): beetel:777vr1_firmware\n[E1] NVD description\n(((\nA flaw has been found in Beetel 777VR1 up to 01.00.09/01.00.09_55. The affected element is an unknown function of the component UART Interface. This manipulation causes improper access controls. It is feasible to perform the attack on the physical device. The complexity of an attack is rather high. The exploitability is described as difficult. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way.\n)))\n[E2] https://gist.github.com/raghav20232023/ea6adcd6d1eca35683570a1094164bd3\n(((\nCWE-284 — Improper Access Control\n\nSeverity\n\nCritical\n\nAttack Vector\n\nPhysical (UART / Serial Console)\n\nDescription\n\nThe Beetel 777VR1 router ships with a production bootloader that exposes a wide range of high-risk diagnostic and control commands intended for development or manufacturing use. These commands are present and fully functional in production firmware and are not restricted by secure boot policies, hardware fuses, or operational mode checks.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "I",
+     "passage_id": "E1",
+     "quote": "Beetel 777VR1",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "AS rule 4: one model (Beetel 777VR1) -> Isolated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Beetel 777VR1",
+     "sheet_quote_status": "verbatim"
+    },
+    "ES": {
+     "content_type": "demonstration on the named product",
+     "letter": "D",
+     "passage_id": "E2",
+     "quote": "The firmware was successfully extracted.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: demonstration on the named product | the gist reports firmware read over the UART boot console on the Beetel 777VR1 (\"The firmware was successfully extracted\") | gist ea6adcd6 (read 2026-11-10) -> Demonstrated (6a). Not a released tool, so not Weaponized.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD reference tagged Exploit: gist raghav20232023/ea6adcd6... [Exploit]",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "component UART Interface. This manipulation causes improper access controls.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "HL key distinction (debug interfaces): access control on the UART console is a firmware/configuration gate -> Firmware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "component UART Interface. This manipulation causes improper access controls.",
+     "sheet_quote_status": "verbatim"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "no-response",
+     "new_device_fix": false,
+     "passage_id": "E1",
+     "quote": "The vendor was contacted early about this disclosure but did not respond in any way.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[MS tag: no-response] MS rule 4, researcher evidence: the CVE record documents a disclosure attempt with no vendor response -> Unremediated. Label status: unconfirmed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "unconfirmed",
+     "sheet_quote": "The vendor was contacted early about this disclosure but did not respond in any way.",
+     "sheet_quote_status": "verbatim"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E2",
+     "quote": "Physical (UART / Serial Console)",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[PAD tag: depth-unknown] PAD rule 3: the researcher gist gives the vector only as \"Physical (UART / Serial Console)\" and does not say where the UART is, read 2026-11-10 -> computed Transient, Low confidence (not a verified label).",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "\"Physical (UART / Serial Console)\" (researcher gist)",
+     "sheet_quote_status": "quoted-passages"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2025-7396",
+   "evidence_sha256": "72a9da842bfd6fa957b8306caa01a690a8935f5d83ac330b8a6eabc22ad05f01",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-7396\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): wolfssl:wolfssl\n[E1] NVD description\n(((\nIn wolfSSL release 5.8.2 blinding support is turned on by default for Curve25519 in applicable builds. The blinding configure option is only for the base C implementation of Curve25519. It is not needed, or available with; ARM assembly builds, Intel assembly builds, and the small Curve25519 feature. While the side-channel attack on extracting a private key would be very difficult to execute in practice, enabling blinding provides an additional layer of protection for devices that may be more susceptible to physical access or side-channel observation.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-7396\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): wolfssl:wolfssl\n[E1] NVD description\n(((\nIn wolfSSL release 5.8.2 blinding support is turned on by default for Curve25519 in applicable builds. The blinding configure option is only for the base C implementation of Curve25519. It is not needed, or available with; ARM assembly builds, Intel assembly builds, and the small Curve25519 feature. While the side-channel attack on extracting a private key would be very difficult to execute in practice, enabling blinding provides an additional layer of protection for devices that may be more susceptible to physical access or side-channel observation.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-7396\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): wolfssl:wolfssl\n[E1] NVD description\n(((\nIn wolfSSL release 5.8.2 blinding support is turned on by default for Curve25519 in applicable builds. The blinding configure option is only for the base C implementation of Curve25519. It is not needed, or available with; ARM assembly builds, Intel assembly builds, and the small Curve25519 feature. While the side-channel attack on extracting a private key would be very difficult to execute in practice, enabling blinding provides an additional layer of protection for devices that may be more susceptible to physical access or side-channel observation.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-7396\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): wolfssl:wolfssl\n[E1] NVD description\n(((\nIn wolfSSL release 5.8.2 blinding support is turned on by default for Curve25519 in applicable builds. The blinding configure option is only for the base C implementation of Curve25519. It is not needed, or available with; ARM assembly builds, Intel assembly builds, and the small Curve25519 feature. While the side-channel attack on extracting a private key would be very difficult to execute in practice, enabling blinding provides an additional layer of protection for devices that may be more susceptible to physical access or side-channel observation.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2025-7396\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): wolfssl:wolfssl\n[E1] NVD description\n(((\nIn wolfSSL release 5.8.2 blinding support is turned on by default for Curve25519 in applicable builds. The blinding configure option is only for the base C implementation of Curve25519. It is not needed, or available with; ARM assembly builds, Intel assembly builds, and the small Curve25519 feature. While the side-channel attack on extracting a private key would be very difficult to execute in practice, enabling blinding provides an additional layer of protection for devices that may be more susceptible to physical access or side-channel observation.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "P",
+     "quote_basis": "omitted",
+     "reason": "AS rule 3: an open-source library used in many products -> Product.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "wolfSSL base C Curve25519 implementation (one vendor shared open-source crypto library).",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "vendor statement, no demonstration",
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "While the side-channel attack on extracting a private key would be very difficult to execute in practice",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: vendor statement, no demonstration | wolfSSL says the attack \"would be very difficult to execute in practice\"; no reference reports a demonstration or gives a PoC -> Theoretical.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "wolfSSL: \"the attack would be very difficult to execute in practice\"; blinding \"provides an additional layer of protection\" (defense-in-depth hardening). CWE-385 Covert Timing Channel. No NVD Exploit tag; vendor severity Low.",
+     "sheet_quote_status": "partial",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "V",
+     "passage_id": "E1",
+     "quote": "In wolfSSL release 5.8.2 blinding support is turned on by default for Curve25519 in applicable builds.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL key distinction (logic vs physical side channel): blinding in the userspace C library removes the secret-dependent correlation -> Volatile.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "wolfSSL 5.8.0 added Curve25519 blinding for the base C implementation; enabled by default in 5.8.2 (PR 8736). CWE-385 (Covert Timing Channel). Reported by Telecom Paris (hardware side-channel group).",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "F",
+     "ms_tag": "upstream",
+     "new_device_fix": false,
+     "passage_id": "E1",
+     "quote": "In wolfSSL release 5.8.2 blinding support is turned on by default for Curve25519 in applicable builds.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: upstream] MS rule 3: wolfSSL 5.8.2 turns blinding on by default for the affected builds -> Fixed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "wolfSSL release note: blinding \"turned on by default\" in 5.8.2 (PR 8736); opt-in since 5.8.0. Authoritative source resolves the cvefeed enable/disable contradiction.",
+     "sheet_quote_status": "quoted-passages"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "While the side-channel attack on extracting a private key would be very difficult to execute in practice, enabling blinding provides an additional layer of protection for devices that may be more susceptible to physical access or side-channel observation.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[PAD tag: depth-unknown] PAD rule 3: AV:P with no concrete physical action described -> Transient, Low.",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "wolfSSL release note [Low CVE-2025-7396]: \"...devices that may be more susceptible to physical access or side-channel observation.\" CVSS AV:P but no physical action described.",
+     "sheet_quote_status": "quoted-passages"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2022-28383",
+   "evidence_sha256": "003a24f17476281dbe0a8cd55270b31eb30140aaa44baae5831e90c0d504b623",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-28383\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): verbatim:executive_fingerprint_secure_ssd_firmware, verbatim:fingerprint_secure_portable_hard_drive_firmware, verbatim:keypad_secure_usb_3.2_gen_1_firmware, verbatim:store_\\'n\\'_go_secure_portable_hdd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in certain Verbatim drives through 2022-03-31. Due to insufficient firmware validation, an attacker can store malicious firmware code for the USB-to-SATA bridge controller on the USB drive (e.g., by leveraging physical access during the supply chain). This code is then executed. This affects Keypad Secure USB 3.2 Gen 1 Drive Part Number #49428, Store 'n' Go Secure Portable HDD GD25LK01-3637-C VER4.0, Executive Fingerprint Secure SSD GDMSFE01-INI3637-C VER1.1, and Fingerprint Secure Portable Hard Drive Part Number #53650.\n)))\n[E2] http://packetstormsecurity.com/files/167508/Verbatim-Store-N-Go-Secure-Portable-HDD-GD25LK01-3637-C-VER4.0-Missing-Trust.html\n(((\n\"The AES 256-bit Hardware Encryption seamlessly encrypts all data on the\ndrive in real-time with a built-in keypad for password input. The SSD\ndoes not store passwords in the computer or system's volatile memory\nmaking it far more secure than software encryption. Also, if it falls\ninto the wrong hands, the SSD will lock and require re-formatting after\n20 failed password attempts.\"[1]\n\nDue to insufficient firmware validation, an attacker can store\nmalicious firmware code for the USB-to-SATA bridge controller on the\nexternal drive which gets executed.\n\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nVulnerability Details:\n\nWhen analyzing the external SSD Verbatim Store 'n' Go Secure Portable\nHDD, Matthias Deeg found out that the validation of the firmware for the\nUSB-to-SATA bridge controller INIC-3637EN only consists of a simple\nCRC-16 check (XMODEM CRC-16).\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-28383\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): verbatim:executive_fingerprint_secure_ssd_firmware, verbatim:fingerprint_secure_portable_hard_drive_firmware, verbatim:keypad_secure_usb_3.2_gen_1_firmware, verbatim:store_\\'n\\'_go_secure_portable_hdd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in certain Verbatim drives through 2022-03-31. Due to insufficient firmware validation, an attacker can store malicious firmware code for the USB-to-SATA bridge controller on the USB drive (e.g., by leveraging physical access during the supply chain). This code is then executed. This affects Keypad Secure USB 3.2 Gen 1 Drive Part Number #49428, Store 'n' Go Secure Portable HDD GD25LK01-3637-C VER4.0, Executive Fingerprint Secure SSD GDMSFE01-INI3637-C VER1.1, and Fingerprint Secure Portable Hard Drive Part Number #53650.\n)))\n[E2] http://packetstormsecurity.com/files/167508/Verbatim-Store-N-Go-Secure-Portable-HDD-GD25LK01-3637-C-VER4.0-Missing-Trust.html\n(((\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nProof of Concept (PoC):\n\nSySS was able to read and write the SPI flash memory containing the\nfirmware of the INIC-3637EN controller (128 KB) using a universal\nprogrammer.\n\nBy analyzing the dumped memory content, SySS found out that the\nINIC-3637EN firmware is stored from the file offset 0x4000 to the file\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-28383\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): verbatim:executive_fingerprint_secure_ssd_firmware, verbatim:fingerprint_secure_portable_hard_drive_firmware, verbatim:keypad_secure_usb_3.2_gen_1_firmware, verbatim:store_\\'n\\'_go_secure_portable_hdd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in certain Verbatim drives through 2022-03-31. Due to insufficient firmware validation, an attacker can store malicious firmware code for the USB-to-SATA bridge controller on the USB drive (e.g., by leveraging physical access during the supply chain). This code is then executed. This affects Keypad Secure USB 3.2 Gen 1 Drive Part Number #49428, Store 'n' Go Secure Portable HDD GD25LK01-3637-C VER4.0, Executive Fingerprint Secure SSD GDMSFE01-INI3637-C VER1.1, and Fingerprint Secure Portable Hard Drive Part Number #53650.\n)))\n[E2] http://packetstormsecurity.com/files/167508/Verbatim-Store-N-Go-Secure-Portable-HDD-GD25LK01-3637-C-VER4.0-Missing-Trust.html\n(((\nProduct: Store 'n' Go Secure Portable HDD\nManufacturer: Verbatim\nAffected Version(s): GD25LK01-3637-C VER4.0\nTested Version(s): GD25LK01-3637-C VER4.0\nVulnerability Type: Missing Immutable Root of Trust in Hardware\n(CWE-1326)\nRisk Level: Medium\nSolution Status: Open\nManufacturer Notification: 2022-01-31\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-28383\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): verbatim:executive_fingerprint_secure_ssd_firmware, verbatim:fingerprint_secure_portable_hard_drive_firmware, verbatim:keypad_secure_usb_3.2_gen_1_firmware, verbatim:store_\\'n\\'_go_secure_portable_hdd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in certain Verbatim drives through 2022-03-31. Due to insufficient firmware validation, an attacker can store malicious firmware code for the USB-to-SATA bridge controller on the USB drive (e.g., by leveraging physical access during the supply chain). This code is then executed. This affects Keypad Secure USB 3.2 Gen 1 Drive Part Number #49428, Store 'n' Go Secure Portable HDD GD25LK01-3637-C VER4.0, Executive Fingerprint Secure SSD GDMSFE01-INI3637-C VER1.1, and Fingerprint Secure Portable Hard Drive Part Number #53650.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-28383\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): verbatim:executive_fingerprint_secure_ssd_firmware, verbatim:fingerprint_secure_portable_hard_drive_firmware, verbatim:keypad_secure_usb_3.2_gen_1_firmware, verbatim:store_\\'n\\'_go_secure_portable_hdd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in certain Verbatim drives through 2022-03-31. Due to insufficient firmware validation, an attacker can store malicious firmware code for the USB-to-SATA bridge controller on the USB drive (e.g., by leveraging physical access during the supply chain). This code is then executed. This affects Keypad Secure USB 3.2 Gen 1 Drive Part Number #49428, Store 'n' Go Secure Portable HDD GD25LK01-3637-C VER4.0, Executive Fingerprint Secure SSD GDMSFE01-INI3637-C VER1.1, and Fingerprint Secure Portable Hard Drive Part Number #53650.\n)))\n[E2] http://packetstormsecurity.com/files/167508/Verbatim-Store-N-Go-Secure-Portable-HDD-GD25LK01-3637-C-VER4.0-Missing-Trust.html\n(((\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n\nProof of Concept (PoC):\n\nSySS was able to read and write the SPI flash memory containing the\nfirmware of the INIC-3637EN controller (128 KB) using a universal\nprogrammer.\n\nBy analyzing the dumped memory content, SySS found out that the\nINIC-3637EN firmware is stored from the file offset 0x4000 to the file\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "catalog part",
+     "as_unknown": false,
+     "letter": "A",
+     "quote_basis": "omitted",
+     "reason": "[AS evidence: catalog part] AS rule 2: the root is the Initio INIC-3637 USB-to-SATA bridge controller (\"INIC3637\" across the named drives), a catalog controller that Initio sells by part number to drive makers; the per-vendor CVE split does not lower AS -> Architectural. Low confidence on spread: the CVE names only Verbatim drives.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Initio INIC-3637 USB-to-SATA bridge controller (product code 'INIC3637'/'3637' across the named drives), used across many vendors' secure drives, not only Verbatim.",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "demonstration on the named products",
+     "letter": "D",
+     "passage_id": "E2",
+     "quote": "SySS was able to read and write the SPI flash memory containing the",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: demonstration on the named products | SYSS advisories (2022-003/007/011/016/045) each report \"SySS was able to read and write the SPI flash memory ... using a universal programmer\" on the named Verbatim drive; a Python checksum tool is described with sample output but NOT released | syss.de SYSS-2022-045 etc. (pasted 2026-11-10) -> Demonstrated (6a). No released exploit artifact, so not Weaponized.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "SYSS-2022-045 is a descriptive advisory (firmware offsets, CRC-16/XMODEM recalculation; a Python checksum-updater is mentioned but NOT included). NVD tags 13/14 references 'Exploit'. NVD CWE-20.",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "H",
+     "passage_id": "E2",
+     "quote": "Vulnerability Type: Missing Immutable Root of Trust in Hardware",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL key distinction (root of trust): the bridge controller has no signature verification (validation is only a CRC), so no root of trust exists in the silicon -> Hardware.",
+     "root_unpatchable": true,
+     "sheet_label_status": "verified",
+     "sheet_quote": "SYSS-2022-045 / CWE-1326 'Missing Immutable Root of Trust in Hardware': the Initio INIC-3637 USB-to-SATA bridge controller accepts unsigned firmware from the SPI flash.",
+     "sheet_quote_status": "quoted-passages"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "no-response",
+     "new_device_fix": false,
+     "quote_basis": "omitted",
+     "reason": "[MS tag: no-response] [root-unpatchable] MS rule 1 + rule 4: SySS documents the disclosure (vendor notified 2022-06-29) and states \"SySS is not aware of a solution\"; no fix or mitigation for deployed drives -> Unremediated. Label status: unconfirmed.",
+     "root_unpatchable": true,
+     "sheet_label_status": "unconfirmed",
+     "sheet_quote": "SYSS-2022-045 Solution: \"SySS is not aware of a solution\"; vendor notified 2022-06-29; no patch/firmware update/mitigation referenced.",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E2",
+     "quote": "SySS was able to read and write the SPI flash memory containing the firmware of the INIC-3637EN controller (128 KB) using a universal programmer.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[PAD tag: depth-unknown] PAD rule 4: the SySS advisories say the SPI flash was read and written \"using a universal programmer\" but do not say where the flash is or how it is reached (in the enclosure, in-circuit, or removed); naming a component is not a location -> computed Transient, Low confidence.",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "SYSS-2022-045: SySS was able to read and write the SPI flash memory containing the firmware of the INIC-3637EN controller (128 KB) using a universal programmer.",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2019-9536",
+   "evidence_sha256": "def1b6c34ebccdb654aa44c39539ce1d7a319793fbf07405a2081ab322160b77",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-9536\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): apple:iphone_3gs\n[E1] NVD description\n(((\nApple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer when unable to allocate memory, aka 'alloc8'. An attacker with physical access to the device can install arbitrary firmware.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-9536\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): apple:iphone_3gs\n[E1] NVD description\n(((\nApple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer when unable to allocate memory, aka 'alloc8'. An attacker with physical access to the device can install arbitrary firmware.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-9536\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): apple:iphone_3gs\n[E1] NVD description\n(((\nApple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer when unable to allocate memory, aka 'alloc8'. An attacker with physical access to the device can install arbitrary firmware.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-9536\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): apple:iphone_3gs\n[E1] NVD description\n(((\nApple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer when unable to allocate memory, aka 'alloc8'. An attacker with physical access to the device can install arbitrary firmware.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-9536\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): apple:iphone_3gs\n[E1] NVD description\n(((\nApple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer when unable to allocate memory, aka 'alloc8'. An attacker with physical access to the device can install arbitrary firmware.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "I",
+     "quote_basis": "omitted",
+     "reason": "AS key distinction (boot code follows the chip): the boot ROM is in Apple silicon used only in Apple's own devices, and the CVE names one model -> Isolated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Products: apple:iphone_3gs",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "released exploit code",
+     "letter": "W",
+     "quote_basis": "omitted",
+     "reason": "ES: released exploit code | github.com/axi0mX/alloc8 and ipwndfu (alloc8.py) are runnable exploit code for this bug | -> Weaponized (3a).",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD reference tagged Exploit: github.com/axi0mX/alloc8 [Exploit]; ipwndfu alloc8.py",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "passage_id": "E1",
+     "quote": "Apple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "HL (mechanism): a heap bug in the boot ROM code (malloc returns a non-NULL pointer when allocation fails) -> Firmware. The ROM being unpatchable is recorded for MS rule 1.",
+     "root_unpatchable": true,
+     "sheet_label_status": "verified",
+     "sheet_quote": "Apple iPhone 3GS bootrom malloc implementation returns a non-NULL pointer",
+     "sheet_quote_status": "verbatim"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "end-of-life",
+     "new_device_fix": true,
+     "quote_basis": "omitted",
+     "reason": "[MS tag: end-of-life] [root-unpatchable] [new-device-fix] MS rule 1: the boot ROM cannot be patched in the field, the fixed ROM exists only in later silicon, and the iPhone 3GS is discontinued and unsupported -> Unremediated.",
+     "root_unpatchable": true,
+     "sheet_label_status": "verified",
+     "sheet_quote": "No vendor advisory; immutable bootrom; fixed ROM only in later silicon",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "T",
+     "quote_basis": "omitted",
+     "reason": "PAD rule 2: the alloc8 exploit runs over the device's USB DFU interface, a designed external interface -> Transient.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "An attacker with physical access to the device can install arbitrary firmware (bootrom/DFU over USB)",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2022-1739",
+   "evidence_sha256": "a809322c0824f0b6ef0a5d694a64005d7df12339de9860b55032a5edde9ebda5",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-1739\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): dominionvoting:imagecast_x\n[E1] NVD description\n(((\nThe tested version of Dominion Voting Systems ImageCast X does not validate application signatures to a trusted root certificate. Use of a trusted root certificate ensures software installed on a device is traceable to, or verifiable against, a cryptographic key provided by the manufacturer to detect tampering. An attacker could leverage this vulnerability to install malicious code, which could also be spread to other vulnerable ImageCast X devices via removable media.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-1739\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): dominionvoting:imagecast_x\n[E1] NVD description\n(((\nThe tested version of Dominion Voting Systems ImageCast X does not validate application signatures to a trusted root certificate. Use of a trusted root certificate ensures software installed on a device is traceable to, or verifiable against, a cryptographic key provided by the manufacturer to detect tampering. An attacker could leverage this vulnerability to install malicious code, which could also be spread to other vulnerable ImageCast X devices via removable media.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-1739\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): dominionvoting:imagecast_x\n[E1] NVD description\n(((\nThe tested version of Dominion Voting Systems ImageCast X does not validate application signatures to a trusted root certificate. Use of a trusted root certificate ensures software installed on a device is traceable to, or verifiable against, a cryptographic key provided by the manufacturer to detect tampering. An attacker could leverage this vulnerability to install malicious code, which could also be spread to other vulnerable ImageCast X devices via removable media.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-1739\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): dominionvoting:imagecast_x\n[E1] NVD description\n(((\nThe tested version of Dominion Voting Systems ImageCast X does not validate application signatures to a trusted root certificate. Use of a trusted root certificate ensures software installed on a device is traceable to, or verifiable against, a cryptographic key provided by the manufacturer to detect tampering. An attacker could leverage this vulnerability to install malicious code, which could also be spread to other vulnerable ImageCast X devices via removable media.\n)))\n[E2] https://www.cisa.gov/uscert/ics/advisories/icsa-22-154-01\n(((\nCISA recommends election officials continue to take and further enhance defensive measures to reduce the risk of exploitation of these vulnerabilities. Specifically, for each election, election officials should:\n\nContact Dominion Voting Systems to determine which software and/or firmware updates need to be applied. Dominion Voting Systems reports to CISA that the above vulnerabilities have been addressed in subsequent software versions.\n\nEnsure all affected devices are physically protected before, during, and after voting.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-1739\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): dominionvoting:imagecast_x\n[E1] NVD description\n(((\nThe tested version of Dominion Voting Systems ImageCast X does not validate application signatures to a trusted root certificate. Use of a trusted root certificate ensures software installed on a device is traceable to, or verifiable against, a cryptographic key provided by the manufacturer to detect tampering. An attacker could leverage this vulnerability to install malicious code, which could also be spread to other vulnerable ImageCast X devices via removable media.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "I",
+     "passage_id": "E1",
+     "quote": "Dominion Voting Systems ImageCast X",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "AS rule 4: one product (ImageCast X) -> Isolated.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Dominion Voting Systems ImageCast X",
+     "sheet_quote_status": "verbatim"
+    },
+    "ES": {
+     "capec_context": "CAPEC: Low, context only",
+     "content_type": "descriptive analysis only",
+     "letter": "T",
+     "quote_basis": "omitted",
+     "reason": "ES: descriptive analysis only | the CISA advisory credits the reporters but links no published demonstration or PoC | CISA ICSA-22-154-01 -> Theoretical. [CAPEC: Low, context only]",
+     "sheet_label_status": "verified",
+     "sheet_quote": "CWE-347, CAPEC likelihoods Low only; no Exploit tag; CISA credits Halderman and Springall as reporters, no linked published demonstration",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "V",
+     "passage_id": "E1",
+     "quote": "does not validate application signatures to a trusted root certificate",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "HL code-signing rule: the failing check is application-level signature validation (\"does not validate application signatures to a trusted root certificate\") -> Volatile.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "does not validate application signatures to a trusted root certificate",
+     "sheet_quote_status": "verbatim"
+    },
+    "MS": {
+     "letter": "F",
+     "ms_tag": "unversioned",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "Dominion Voting Systems reports to CISA that the above vulnerabilities have been addressed in subsequent software versions.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[MS tag: unversioned] MS rule 3: Dominion \"reports to CISA that the above vulnerabilities have been addressed in subsequent software versions\"; no version given -> Fixed, Low. Label status: unconfirmed.",
+     "root_unpatchable": false,
+     "sheet_label_status": "unconfirmed",
+     "sheet_quote": "Dominion Voting Systems reports to CISA that the above vulnerabilities have been addressed in subsequent software versions.",
+     "sheet_quote_status": "verbatim"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "install malicious code, which could also be spread to other vulnerable ImageCast X devices via removable media",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "PAD rule 2: the CVE names removable media as the route -> Transient.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "install malicious code, which could also be spread to other vulnerable ImageCast X devices via removable media",
+     "sheet_quote_status": "verbatim"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2022-45163",
+   "evidence_sha256": "bad24e3e4092200f825d9074e041e86d83f0f097f2aed39002050660d8f5850e",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-45163\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): nxp:i.mx_6_firmware, nxp:i.mx_6dual_firmware, nxp:i.mx_6duallite_firmware, nxp:i.mx_6dualplus_firmware, nxp:i.mx_6quad_firmware, nxp:i.mx_6quadplus_firmware, nxp:i.mx_6solo_firmware, nxp:i.mx_6sololite_firmware (+15 more)\n[E1] NVD description\n(((\nAn information-disclosure vulnerability exists on select NXP devices when configured in Serial Download Protocol (SDP) mode: i.MX RT 1010, i.MX RT 1015, i.MX RT 1020, i.MX RT 1050, i.MX RT 1060, i.MX 6 Family, i.MX 7Dual/Solo, i.MX 7ULP, i.MX 8M Quad, i.MX 8M Mini, and Vybrid. In a device security-enabled configuration, memory contents could potentially leak to physically proximate attackers via the respective SDP port in cold and warm boot attacks. (The recommended mitigation is to completely disable the SDP mode by programming a one-time programmable eFUSE. Customers can contact NXP for additional information.)\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-45163\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): nxp:i.mx_6_firmware, nxp:i.mx_6dual_firmware, nxp:i.mx_6duallite_firmware, nxp:i.mx_6dualplus_firmware, nxp:i.mx_6quad_firmware, nxp:i.mx_6quadplus_firmware, nxp:i.mx_6solo_firmware, nxp:i.mx_6sololite_firmware (+15 more)\n[E1] NVD description\n(((\nAn information-disclosure vulnerability exists on select NXP devices when configured in Serial Download Protocol (SDP) mode: i.MX RT 1010, i.MX RT 1015, i.MX RT 1020, i.MX RT 1050, i.MX RT 1060, i.MX 6 Family, i.MX 7Dual/Solo, i.MX 7ULP, i.MX 8M Quad, i.MX 8M Mini, and Vybrid. In a device security-enabled configuration, memory contents could potentially leak to physically proximate attackers via the respective SDP port in cold and warm boot attacks. (The recommended mitigation is to completely disable the SDP mode by programming a one-time programmable eFUSE. Customers can contact NXP for additional information.)\n)))\n[E2] https://research.nccgroup.com/2022/11/17/cve-2022-45163/\n(((\nTechnical Advisory – NXP i.MX SDP_READ_DISABLE Fuse Bypass (CVE-2022-45163) – NCC Group Research\n\nSkip to content\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-45163\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): nxp:i.mx_6_firmware, nxp:i.mx_6dual_firmware, nxp:i.mx_6duallite_firmware, nxp:i.mx_6dualplus_firmware, nxp:i.mx_6quad_firmware, nxp:i.mx_6quadplus_firmware, nxp:i.mx_6solo_firmware, nxp:i.mx_6sololite_firmware (+15 more)\n[E1] NVD description\n(((\nAn information-disclosure vulnerability exists on select NXP devices when configured in Serial Download Protocol (SDP) mode: i.MX RT 1010, i.MX RT 1015, i.MX RT 1020, i.MX RT 1050, i.MX RT 1060, i.MX 6 Family, i.MX 7Dual/Solo, i.MX 7ULP, i.MX 8M Quad, i.MX 8M Mini, and Vybrid. In a device security-enabled configuration, memory contents could potentially leak to physically proximate attackers via the respective SDP port in cold and warm boot attacks. (The recommended mitigation is to completely disable the SDP mode by programming a one-time programmable eFUSE. Customers can contact NXP for additional information.)\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-45163\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): nxp:i.mx_6_firmware, nxp:i.mx_6dual_firmware, nxp:i.mx_6duallite_firmware, nxp:i.mx_6dualplus_firmware, nxp:i.mx_6quad_firmware, nxp:i.mx_6quadplus_firmware, nxp:i.mx_6solo_firmware, nxp:i.mx_6sololite_firmware (+15 more)\n[E1] NVD description\n(((\nAn information-disclosure vulnerability exists on select NXP devices when configured in Serial Download Protocol (SDP) mode: i.MX RT 1010, i.MX RT 1015, i.MX RT 1020, i.MX RT 1050, i.MX RT 1060, i.MX 6 Family, i.MX 7Dual/Solo, i.MX 7ULP, i.MX 8M Quad, i.MX 8M Mini, and Vybrid. In a device security-enabled configuration, memory contents could potentially leak to physically proximate attackers via the respective SDP port in cold and warm boot attacks. (The recommended mitigation is to completely disable the SDP mode by programming a one-time programmable eFUSE. Customers can contact NXP for additional information.)\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2022-45163\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): nxp:i.mx_6_firmware, nxp:i.mx_6dual_firmware, nxp:i.mx_6duallite_firmware, nxp:i.mx_6dualplus_firmware, nxp:i.mx_6quad_firmware, nxp:i.mx_6quadplus_firmware, nxp:i.mx_6solo_firmware, nxp:i.mx_6sololite_firmware (+15 more)\n[E1] NVD description\n(((\nAn information-disclosure vulnerability exists on select NXP devices when configured in Serial Download Protocol (SDP) mode: i.MX RT 1010, i.MX RT 1015, i.MX RT 1020, i.MX RT 1050, i.MX RT 1060, i.MX 6 Family, i.MX 7Dual/Solo, i.MX 7ULP, i.MX 8M Quad, i.MX 8M Mini, and Vybrid. In a device security-enabled configuration, memory contents could potentially leak to physically proximate attackers via the respective SDP port in cold and warm boot attacks. (The recommended mitigation is to completely disable the SDP mode by programming a one-time programmable eFUSE. Customers can contact NXP for additional information.)\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "catalog part",
+     "as_unknown": false,
+     "letter": "A",
+     "passage_id": "E1",
+     "quote": "An information-disclosure vulnerability exists on select NXP devices when configured in Serial Download Protocol (SDP) mode: i.MX RT 1010, i.MX RT 1015, i.MX RT 1020, i.MX RT 1050, i.MX RT 1060, i.MX 6 Family, i.MX 7Dual/Solo, i.MX 7ULP, i.MX 8M Quad, i.MX 8M Mini, and Vybrid.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[AS evidence: catalog part] AS rule 2, boot code follows the chip: the flaw is in the NXP i.MX boot ROM (SDP), built into catalog i.MX/Vybrid parts (i.MX 6, i.MX RT 1010, i.MX 8M Mini) that NXP sells to device makers -> Architectural.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "i.MX RT 1010 ... i.MX 8M Mini, and Vybrid",
+     "sheet_quote_status": "verbatim-in-segments"
+    },
+    "ES": {
+     "content_type": "demonstration on the named product",
+     "letter": "D",
+     "quote_basis": "omitted",
+     "reason": "ES: demonstration on the named product | NCC Group technical advisory describes and carries out the SDP CHECK_DATA timing side-channel on the named NXP i.MX parts to infer memory despite the read-disable fuse | research.nccgroup.com/2022/11/17/cve-2022-45163 (read prior session) -> Demonstrated (6a). No released tool, so not Weaponized.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD reference tagged Exploit: research.nccgroup.com/2022/11/17/cve-2022-45163 [Exploit]",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "F",
+     "quote_basis": "omitted",
+     "reason": "HL (mechanism): logic/design flaw in boot ROM code -- the ROM still processes WRITE_DCD/CHECK_DATA after the SDP read-disable fuse is set, letting memory be inferred (NCC Group) -> Firmware. The ROM not being customer-updatable is recorded for MS rule 1, not HL.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "select NXP devices when configured in Serial Download Protocol (SDP) mode (boot ROM)",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "M",
+     "ms_tag": "vendor-mitigation",
+     "new_device_fix": false,
+     "passage_id": "E1",
+     "quote": "The recommended mitigation is to completely disable the SDP mode by programming a one-time programmable eFUSE.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[MS tag: vendor-mitigation] MS rule 1: root in unpatchable boot ROM (immutability flag); configuration lockdown on deployed boards (SDP_DISABLE eFuse, NXP concurs) -> Mitigated.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "The recommended mitigation is to completely disable the SDP mode by programming a one-time programmable eFUSE.",
+     "sheet_quote_status": "verbatim"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "T",
+     "passage_id": "E1",
+     "quote": "memory contents could potentially leak to physically proximate attackers via the respective SDP port in cold and warm boot attacks",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "PAD key distinction: the Serial Download Protocol port is a designed interface of the boot ROM -> Transient.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "memory contents could potentially leak to physically proximate attackers via the respective SDP port in cold and warm boot attacks",
+     "sheet_quote_status": "verbatim"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2020-13468",
+   "evidence_sha256": "03b7db84ff37578a78dd4699535b29dd4ff72d03beb3bc577ea7055028405738",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13468\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): gigadevice:gd32f130_firmware\n[E1] NVD description\n(((\nGigadevice GD32F130 devices allow physical attackers to escalate their debug interface permissions via fault injection into inter-IC bonding wires (which have insufficient physical protection).\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13468\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): gigadevice:gd32f130_firmware\n[E1] NVD description\n(((\nGigadevice GD32F130 devices allow physical attackers to escalate their debug interface permissions via fault injection into inter-IC bonding wires (which have insufficient physical protection).\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13468\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): gigadevice:gd32f130_firmware\n[E1] NVD description\n(((\nGigadevice GD32F130 devices allow physical attackers to escalate their debug interface permissions via fault injection into inter-IC bonding wires (which have insufficient physical protection).\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13468\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): gigadevice:gd32f130_firmware\n[E1] NVD description\n(((\nGigadevice GD32F130 devices allow physical attackers to escalate their debug interface permissions via fault injection into inter-IC bonding wires (which have insufficient physical protection).\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2020-13468\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): gigadevice:gd32f130_firmware\n[E1] NVD description\n(((\nGigadevice GD32F130 devices allow physical attackers to escalate their debug interface permissions via fault injection into inter-IC bonding wires (which have insufficient physical protection).\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "catalog part",
+     "as_unknown": false,
+     "letter": "A",
+     "passage_id": "E1",
+     "quote": "Gigadevice GD32F130 devices",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[AS evidence: catalog part] AS rule 2: the flaw is in the GD32F130 chip package itself, a catalog MCU that GigaDevice sells by part number to device makers -> Architectural.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "Gigadevice GD32F130 devices",
+     "sheet_quote_status": "verbatim"
+    },
+    "ES": {
+     "content_type": "released exploit code",
+     "letter": "W",
+     "quote_basis": "omitted",
+     "reason": "ES: released exploit code | the same paper releases code for its PoCs (\"Supplementary material and code is available\") | arxiv.org/pdf/2008.09710 (read 2026-11-10) -> Weaponized (3a).",
+     "sheet_label_status": "verified",
+     "sheet_quote": "NVD reference tagged Exploit: usenix.org woot20-paper-obermaier.pdf [Exploit]; PoC code published",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "H",
+     "passage_id": "E1",
+     "quote": "inter-IC bonding wires (which have insufficient physical protection)",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "HL rule 1: the root is a property of the chip package (bonding wires \"which have insufficient physical protection\"); the paper's remedies are manufacturing changes -> Hardware.",
+     "root_unpatchable": true,
+     "sheet_label_status": "verified",
+     "sheet_quote": "inter-IC bonding wires (which have insufficient physical protection)",
+     "sheet_quote_status": "verbatim"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "unknown",
+     "new_device_fix": false,
+     "quote_basis": "omitted",
+     "reason": "[MS tag: unknown] [root-unpatchable] MS rule 1: the paper proposes only manufacturer-side changes and reports a coordinated disclosure with no vendor outcome; no source states a fix or mitigation for deployed parts -> computed Unremediated, not confirmed.",
+     "root_unpatchable": true,
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "Paper recommends a fix 'in an updated hardware revision'; no vendor advisory or mitigation found",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "S",
+     "quote_basis": "omitted",
+     "reason": "PAD rule 2: the attack opens the chip package to reach the bonding wires -> Invasive.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "via fault injection into inter-IC bonding wires (paper: wires 'become accessible by partially removing the casing' ... 'carefully removed via sand paper')",
+     "sheet_quote_status": "missing"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2021-33889",
+   "evidence_sha256": "62bc45227da6e7d171a0f66be53ce5fad558727fd48884b7aee011845c90f598",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2021-33889\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): openthread:wpantund\n[E1] NVD description\n(((\nOpenThread wpantund through 2021-07-02 has a stack-based Buffer Overflow because of an inconsistency in the integer data type for metric_len.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2021-33889\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): openthread:wpantund\n[E1] NVD description\n(((\nOpenThread wpantund through 2021-07-02 has a stack-based Buffer Overflow because of an inconsistency in the integer data type for metric_len.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2021-33889\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): openthread:wpantund\n[E1] NVD description\n(((\nOpenThread wpantund through 2021-07-02 has a stack-based Buffer Overflow because of an inconsistency in the integer data type for metric_len.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2021-33889\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): openthread:wpantund\n[E1] NVD description\n(((\nOpenThread wpantund through 2021-07-02 has a stack-based Buffer Overflow because of an inconsistency in the integer data type for metric_len.\n)))\n[E2] https://github.com/fireeye/Vulnerability-Disclosures/blob/master/FEYE-2021-0019/FEYE-2021-0019.md\n(((\nStack buffer overflow may be triggered while writing to a variable metric_len, which is defined as unsigned short (ref: https://github.com/openthread/wpantund/blob/master/src/ncp-spinel/SpinelNCPInstance.cpp#L2180) but is considered as unsigned int (ref: https://github.com/openthread/wpantund/blob/master/third_party/openthread/src/ncp/spinel.c#L597).\n\n## Resolution\nThe issue is fixed in commit 2b6f6c54bba3ab397f0e83f9d5e9faee905ac559. The commit is yet to be merged as of 2 July 2021.\n\n## Discovery Credits\n- Rushikesh D. Nandedkar, FireEye Mandiant\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2021-33889\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H (base 6.8)\nAffected products (NVD CPE): openthread:wpantund\n[E1] NVD description\n(((\nOpenThread wpantund through 2021-07-02 has a stack-based Buffer Overflow because of an inconsistency in the integer data type for metric_len.\n)))\n[E2] https://github.com/fireeye/Vulnerability-Disclosures/blob/master/FEYE-2021-0019/FEYE-2021-0019.md\n(((\n# FEYE-2021-0019\nWpantund contains stack overflow vulnerability for all the versions from 4ae4619d7db67db8f316507ceb91879221da0c42 to bf45115f41ba2b8029eda174be2b93dea73b9261 (both of the commits inclusive)\n\n## Impact\nMedium - 2 byte stack overflow may cause code execution or denial of service\n\n## Exploitability\nLow - An attacker must have access to the device.\n\n## CVE Reference\nCVE-2021-33889\n\n## Technical Details\nStack buffer overflow may be triggered while writing to a variable metric_len, which is defined as unsigned short (ref: https://github.com/openthread/wpantund/blob/master/src/ncp-spinel/SpinelNCPInstance.cpp#L2180) but is considered as unsigned int (ref: https://github.com/openthread/wpantund/blob/master/third_party/openthread/src/ncp/spinel.c#L597).\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "none",
+     "as_unknown": false,
+     "letter": "P",
+     "quote_basis": "omitted",
+     "reason": "AS rule 3: an open-source component -> Product.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "openthread:wpantund",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "capec_context": "CAPEC: High, context only",
+     "content_type": "no CVE-specific evidence",
+     "letter": "T",
+     "quote_basis": "omitted",
+     "reason": "ES: no CVE-specific evidence | no reference reports a demonstration, reproducer or PoC; not in KEV -> Theoretical. [CAPEC: High, context only]",
+     "sheet_label_status": "verified",
+     "sheet_quote": "CWE-787 -> CWE-119 CAPEC High, Medium; no Exploit tag",
+     "sheet_quote_status": "missing",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "V",
+     "quote_basis": "omitted",
+     "reason": "HL rule 3: a buffer overflow in wpantund, a host userspace daemon -> Volatile.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "OpenThread wpantund ... SpinelNCPInstance.cpp (host userspace daemon)",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "fix-pending",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "The issue is fixed in commit 2b6f6c54bba3ab397f0e83f9d5e9faee905ac559. The commit is yet to be merged as of 2 July 2021.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "[MS tag: fix-pending] MS rule 4: the one-line fix exists only as unmerged wpantund PR 503 ('yet to be merged as of 2 July 2021'; repository archived); no release ships it -> Unremediated (fix written, not released).",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "The issue is fixed in commit 2b6f6c54 ... The commit is yet to be merged as of 2 July 2021. (issue #502 still Open; repository archived)",
+     "sheet_quote_status": "missing"
+    },
+    "PAD": {
+     "depth_unknown": true,
+     "letter": "T",
+     "passage_id": "E2",
+     "quote": "Exploitability Low - An attacker must have access to the device.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[PAD tag: depth-unknown] PAD rule 3: the CVE says only \"An attacker must have access to the device\" -> computed Transient, Low confidence.",
+     "sheet_label_status": "computed-default",
+     "sheet_quote": "Exploitability Low - An attacker must have access to the device.",
+     "sheet_quote_status": "verbatim"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  },
+  {
+   "cve": "CVE-2019-17391",
+   "evidence_sha256": "e5a8c784ab9bae17e160661b3e45a3d94651e6447dc26589af14fd0889f66d73",
+   "inputs": {
+    "AS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-17391\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): espressif:esp32-d0wd_firmware, espressif:esp32-d2wd_firmware, espressif:esp32-pico-d4_firmware, espressif:esp32-s0wd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in the Espressif ESP32 mask ROM code 2016-06-08 0 through 2. Lack of anti-glitch mitigations in the first stage bootloader of the ESP32 chip allows an attacker (with physical access to the device) to read the contents of read-protected eFuses, such as flash encryption and secure boot keys, by injecting a glitch into the power supply of the chip shortly after reset.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "ES": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-17391\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): espressif:esp32-d0wd_firmware, espressif:esp32-d2wd_firmware, espressif:esp32-pico-d4_firmware, espressif:esp32-s0wd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in the Espressif ESP32 mask ROM code 2016-06-08 0 through 2. Lack of anti-glitch mitigations in the first stage bootloader of the ESP32 chip allows an attacker (with physical access to the device) to read the contents of read-protected eFuses, such as flash encryption and secure boot keys, by injecting a glitch into the power supply of the chip shortly after reset.\n)))\n[E2] https://www.espressif.com/en/news/Security_Advisory_Concerning_Fault_Injection_and_eFuse_Protections\n(((\nAt time of writing, currently available ESP32 chips (ESP32-D0WD, ESP32-D2WD, ESP32-S0WD, ESP32-PICO-D4, and related modules) are vulnerable to this attack. The ESP32-D0WD-V3 chip has checks in ROM which prevent this attack. This chip and related modules will be available in Q4 2019. More information about ESP32-D0WD-V3 will be released soon.\n\nThis issue has been found and disclosed to Espressif by LimitedResults. Espressif thanks LimitedResults for responsibly disclosing this issue.\n\nWhat is fault injection?\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "HL": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-17391\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): espressif:esp32-d0wd_firmware, espressif:esp32-d2wd_firmware, espressif:esp32-pico-d4_firmware, espressif:esp32-s0wd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in the Espressif ESP32 mask ROM code 2016-06-08 0 through 2. Lack of anti-glitch mitigations in the first stage bootloader of the ESP32 chip allows an attacker (with physical access to the device) to read the contents of read-protected eFuses, such as flash encryption and secure boot keys, by injecting a glitch into the power supply of the chip shortly after reset.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "MS": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-17391\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): espressif:esp32-d0wd_firmware, espressif:esp32-d2wd_firmware, espressif:esp32-pico-d4_firmware, espressif:esp32-s0wd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in the Espressif ESP32 mask ROM code 2016-06-08 0 through 2. Lack of anti-glitch mitigations in the first stage bootloader of the ESP32 chip allows an attacker (with physical access to the device) to read the contents of read-protected eFuses, such as flash encryption and secure boot keys, by injecting a glitch into the power supply of the chip shortly after reset.\n)))\n[E2] https://www.espressif.com/en/news/Security_Advisory_Concerning_Fault_Injection_and_eFuse_Protections\n(((\nRecommendations for ESP32 Users\n\nIf producing devices which require ESP32 Flash Encryption and/or Secure Boot features then it is recommended to use ESP32-D0WD-V3 chips or the related ESP32-WROVER-E modules which include fault injection checks in ROM. Please contact Espressif Sales with your requirements.\n\nFor already deployed hardware using other ESP32 silicon revisions, there is no software mitigation for this issue.\n\nAdditional general recommendations:\n\n• Remove any unnecessary sensitive data from flash storage, if possible. This includes providing a “factory reset” option which removes customer data from flash before the product is sold or disposed of.\n)))\n=== END OF EXAMPLE EVIDENCE ===",
+    "PAD": "=== EXAMPLE EVIDENCE (shortened; for calibration only; never quote from an example) ===\nCVE: CVE-2019-17391\nCVSS vector: v3.1 CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N (base 4.6)\nAffected products (NVD CPE): espressif:esp32-d0wd_firmware, espressif:esp32-d2wd_firmware, espressif:esp32-pico-d4_firmware, espressif:esp32-s0wd_firmware\n[E1] NVD description\n(((\nAn issue was discovered in the Espressif ESP32 mask ROM code 2016-06-08 0 through 2. Lack of anti-glitch mitigations in the first stage bootloader of the ESP32 chip allows an attacker (with physical access to the device) to read the contents of read-protected eFuses, such as flash encryption and secure boot keys, by injecting a glitch into the power supply of the chip shortly after reset.\n)))\n=== END OF EXAMPLE EVIDENCE ==="
+   },
+   "outputs": {
+    "AS": {
+     "as_evidence": "catalog part",
+     "as_unknown": false,
+     "letter": "A",
+     "quote_basis": "omitted",
+     "reason": "[AS evidence: catalog part] AS rule 2: the flaw is in ESP32 silicon; the CVE lists Espressif catalog part numbers (esp32-d0wd, esp32-d2wd, esp32-pico-d4, esp32-s0wd) sold to device makers -> Architectural.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "esp32-d0wd, esp32-d2wd, esp32-pico-d4, esp32-s0wd",
+     "sheet_quote_status": "missing"
+    },
+    "ES": {
+     "content_type": "demonstration on the named product, fault injection",
+     "letter": "D",
+     "passage_id": "E2",
+     "quote": "This issue has been found and disclosed to Espressif by LimitedResults. Espressif thanks LimitedResults for responsibly disclosing this issue.",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "ES: demonstration on the named product, fault injection | Espressif's advisory states \"This issue has been found and disclosed to Espressif by LimitedResults\", who published the attack and its result on the ESP32 | -> Demonstrated (6a). Fault injection with no released tool, so not Weaponized.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "CWE-755 no usable mapping; Espressif: 'This issue has been found and disclosed to Espressif by LimitedResults' (published attack)",
+     "sheet_quote_status": "quoted-passages",
+     "source_unread": false,
+     "w_vendor_asserted": false
+    },
+    "HL": {
+     "letter": "H",
+     "passage_id": "E1",
+     "quote": "Lack of anti-glitch mitigations",
+     "quote_basis": "approved replacement from quote_fixes.csv",
+     "reason": "HL rule 1: the root is the silicon's glitch susceptibility (\"Lack of anti-glitch mitigations\" in mask ROM) -> Hardware.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "Lack of anti-glitch mitigations in the first stage bootloader (mask ROM code 2016-06-08)",
+     "sheet_quote_status": "missing"
+    },
+    "MS": {
+     "letter": "U",
+     "ms_tag": "declined",
+     "new_device_fix": false,
+     "passage_id": "E2",
+     "quote": "For already deployed hardware using other ESP32 silicon revisions, there is no software mitigation for this issue.",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "[MS tag: declined] MS rule 1: root-unpatchable (silicon glitch susceptibility; mask ROM). Espressif's advisory states \"For already deployed hardware using other ESP32 silicon revisions, there is no software mitigation for this issue\"; the fix is in new silicon (ESP32-D0WD-V3 ROM checks), which the new-device rule does not count -> Unremediated. Note: per-device unique Secure Boot / Flash Encryption keys limit blast radius but do not hinder the attack on a device and cannot be changed on units already provisioned, so they are not scored as a mitigation (same decision as CVE-2023-35818). Attributes: root-unpatchable; new-device-fix.",
+     "root_unpatchable": false,
+     "sheet_label_status": "verified",
+     "sheet_quote": "For already deployed hardware using other ESP32 silicon revisions, there is no software mitigation for this issue.",
+     "sheet_quote_status": "verbatim"
+    },
+    "PAD": {
+     "depth_unknown": false,
+     "letter": "E",
+     "passage_id": "E1",
+     "quote": "by injecting a glitch into the power supply of the chip shortly after reset",
+     "quote_basis": "sheet quote, verbatim in the Evidence",
+     "reason": "PAD rule 4: an active glitch on the chip's supply needs the chip reached on the board -> Extended.",
+     "sheet_label_status": "verified",
+     "sheet_quote": "by injecting a glitch into the power supply of the chip shortly after reset",
+     "sheet_quote_status": "verbatim"
+    }
+   },
+   "snapshot_id": "S20261111",
+   "stale_fix_rows": [],
+   "unknown_tags": []
+  }
+ ],
+ "format_version": 4,
+ "lists": {
+  "all": {
+   "AS": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-47822",
+    "CVE-2026-1410",
+    "CVE-2025-24200",
+    "CVE-2024-45678",
+    "CVE-2025-27460",
+    "CVE-2019-19560",
+    "CVE-2020-25082",
+    "CVE-2026-1411",
+    "CVE-2025-7396",
+    "CVE-2022-28383",
+    "CVE-2019-9536",
+    "CVE-2022-1739",
+    "CVE-2022-45163",
+    "CVE-2020-13468",
+    "CVE-2021-33889",
+    "CVE-2019-17391"
+   ],
+   "ES": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-47822",
+    "CVE-2026-1410",
+    "CVE-2025-24200",
+    "CVE-2024-45678",
+    "CVE-2025-27460",
+    "CVE-2019-19560",
+    "CVE-2020-25082",
+    "CVE-2026-1411",
+    "CVE-2025-7396",
+    "CVE-2022-28383",
+    "CVE-2019-9536",
+    "CVE-2022-1739",
+    "CVE-2022-45163",
+    "CVE-2020-13468",
+    "CVE-2021-33889",
+    "CVE-2019-17391"
+   ],
+   "HL": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-47822",
+    "CVE-2026-1410",
+    "CVE-2025-24200",
+    "CVE-2024-45678",
+    "CVE-2025-27460",
+    "CVE-2019-19560",
+    "CVE-2020-25082",
+    "CVE-2026-1411",
+    "CVE-2025-7396",
+    "CVE-2022-28383",
+    "CVE-2019-9536",
+    "CVE-2022-1739",
+    "CVE-2022-45163",
+    "CVE-2020-13468",
+    "CVE-2021-33889",
+    "CVE-2019-17391"
+   ],
+   "MS": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-47822",
+    "CVE-2026-1410",
+    "CVE-2025-24200",
+    "CVE-2024-45678",
+    "CVE-2025-27460",
+    "CVE-2019-19560",
+    "CVE-2020-25082",
+    "CVE-2026-1411",
+    "CVE-2025-7396",
+    "CVE-2022-28383",
+    "CVE-2019-9536",
+    "CVE-2022-1739",
+    "CVE-2022-45163",
+    "CVE-2020-13468",
+    "CVE-2021-33889",
+    "CVE-2019-17391"
+   ],
+   "PAD": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-47822",
+    "CVE-2026-1410",
+    "CVE-2025-24200",
+    "CVE-2024-45678",
+    "CVE-2025-27460",
+    "CVE-2019-19560",
+    "CVE-2020-25082",
+    "CVE-2026-1411",
+    "CVE-2025-7396",
+    "CVE-2022-28383",
+    "CVE-2019-9536",
+    "CVE-2022-1739",
+    "CVE-2022-45163",
+    "CVE-2020-13468",
+    "CVE-2021-33889",
+    "CVE-2019-17391"
+   ]
+  },
+  "core": {
+   "AS": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2025-47822",
+    "CVE-2019-9536"
+   ],
+   "ES": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-24200",
+    "CVE-2025-27460",
+    "CVE-2020-25082",
+    "CVE-2025-7396"
+   ],
+   "HL": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-7396",
+    "CVE-2021-33889"
+   ],
+   "MS": [
+    "CVE-2022-20660",
+    "CVE-2025-15083",
+    "CVE-2020-13799",
+    "CVE-2020-13466",
+    "CVE-2023-35818",
+    "CVE-2025-24200",
+    "CVE-2024-45678",
+    "CVE-2025-27460",
+    "CVE-2019-19560",
+    "CVE-2020-25082",
+    "CVE-2019-9536",
+    "CVE-2022-1739",
+    "CVE-2021-33889"
+   ],
+   "PAD": [
+    "CVE-2022-20660",
+    "CVE-2020-13466",
+    "CVE-2026-1410",
+    "CVE-2026-1411",
+    "CVE-2019-9536",
+    "CVE-2022-45163"
+   ]
+  }
+ },
+ "note": "Generated by scripts/build_fewshot.py from the reference sheet. Do not edit by hand.",
+ "rubric_sha256": "55538c3832fe38c5f5f51a5d5168d4d87601e610c80ac95871799c5b2f934471",
+ "rubric_version": "2.0",
+ "sha256": "2ef1cee78310979137f52e7047ccfe3a13b277a89288b21ca2cc102f1b0fdc49",
+ "snapshot_id": "S20261111",
+ "source_sheet_sha256": "2bff49e459d59b4168f63c69d3e4f9e05de71d86d22d8f355f707d97de82f819"
+}

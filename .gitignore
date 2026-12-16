@@ -1,0 +1,29 @@
+.env
+env
+*.env
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+cache/
+output/
+~$*.xlsx
+# Reference sheets other than the pipeline's input are local only, never committed or shared
+# (e.g. reference_scoring_sheet_scored_v2.0_frozen.xlsx, reference_scoring_sheet_corrected_2026-11-13.xlsx).
+data/reference/*
+!data/reference/reference_scoring_sheet_scored.xlsx
+*.egg-info/
+.vscode/
+review/
+state/
+# copies used to test the refresh (state_refresh_test/, cache_refresh_test/): local only
+state_*/
+cache_*/
+exports/
+snapshot_*.tar.gz
+snapshot_*.tar.gz.sha256
+
+# local-only corpus dashboard (not shared)
+dashboard/
