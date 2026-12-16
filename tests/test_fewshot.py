@@ -172,6 +172,11 @@ def test_hash_roundtrip_and_hand_edit_detected(tmp_path):
         fewshot.load(p)
 
 
+# Supporting quotes replaced in the sheet with source text on 2026-12-15, after the runs. The few-shot file is
+# pinned to those runs, so it keeps the earlier cell text in `sheet_quote`, a field that no prompt contains.
+QUOTES_REPLACED_LATER = {("CVE-2020-13799", "ES"), ("CVE-2025-47822", "ES")}
+
+
 def test_stored_file_matches_the_sheet(cfg, refs, guard):
     doc = fewshot.load(cfg.path("data/fewshot/examples_v2.json"))
     tuning = tuning_set(refs)
@@ -179,7 +184,8 @@ def test_stored_file_matches_the_sheet(cfg, refs, guard):
     for e, c in zip(doc["examples"], tuning):
         for d in DIMS:
             out = e["outputs"][d]
-            assert out["letter"] == c.labels[d].decision and out["sheet_quote"] == c.labels[d].quote
+            assert out["letter"] == c.labels[d].decision
+            assert (out["sheet_quote"] == c.labels[d].quote) is ((c.cve, d) not in QUOTES_REPLACED_LATER)
             assert "[was" not in out["reason"]
             if "quote" in out:
                 assert not fewshot.is_note(out["quote"])

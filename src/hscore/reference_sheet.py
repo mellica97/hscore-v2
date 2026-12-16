@@ -270,6 +270,9 @@ def make_pipeline_copy(src: str | Path, dst: str | Path) -> dict:
                  "reviewers' conclusions from those searches.",
                  "The Advisory excerpts cells of the 85 eval rows are blank: they held third-party text, which is not "
                  "redistributed. The NVD references column links to the sources.",
+                 "The ES Supporting quotes of CVE-2020-13799 and CVE-2025-47822 were replaced with text from the source "
+                 "on 2026-12-15; the labels did not change. data/fewshot/examples_v2.json, which the reported runs "
+                 "used, keeps the earlier cell text in its sheet_quote field, which is never sent to a model.",
                  "Removed: the history, Note, Rubric-defect flag and Rubric ambiguous? columns, and the Rubric v0.4 tab.",
                  "Do not fill in the eval rows."):
         about.append([line])
