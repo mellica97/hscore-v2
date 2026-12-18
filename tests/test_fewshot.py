@@ -172,9 +172,10 @@ def test_hash_roundtrip_and_hand_edit_detected(tmp_path):
         fewshot.load(p)
 
 
-# Supporting quotes replaced in the sheet with source text on 2026-12-15, after the runs. The few-shot file is
-# pinned to those runs, so it keeps the earlier cell text in `sheet_quote`, a field that no prompt contains.
-QUOTES_REPLACED_LATER = {("CVE-2020-13799", "ES"), ("CVE-2025-47822", "ES")}
+# Supporting quotes replaced in the sheet with source text on 2026-12-15 and 2026-12-17, after the runs. The few-shot
+# file is pinned to those runs, so it keeps the earlier cell text in `sheet_quote`, a field that no prompt contains.
+QUOTES_REPLACED_LATER = {("CVE-2020-13799", "ES"), ("CVE-2025-47822", "ES"),
+                         ("CVE-2020-25082", "ES"), ("CVE-2025-7396", "MS")}
 
 
 def test_stored_file_matches_the_sheet(cfg, refs, guard):
